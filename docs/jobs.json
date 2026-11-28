@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T14:35:46+00:00",
+ "generated_at": "2026-11-28T21:55:11+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8906173",
@@ -1431,41 +1431,6 @@
    "owner_only": false
   },
   {
-   "key": "comeet:Fetcherr:40.F62",
-   "source": "comeet",
-   "origin": "board",
-   "company": "Fetcherr",
-   "title": "Support Engineer",
-   "location": "Netanya (Remote)",
-   "region": "center",
-   "url": "https://www.comeet.com/jobs/fetcherr/68.006/support-engineer/40.F62",
-   "field": "support",
-   "field_label": "תמיכה / IT",
-   "level": "possible",
-   "employment": "full",
-   "years": 1,
-   "hybrid": true,
-   "degree": "bsc_done",
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": true,
-   "relocation": false,
-   "owner_hide": false,
-   "score": 0,
-   "tier": "long",
-   "reasons": [
-    "בלי רמה מוגדרת",
-    "שנת ניסיון",
-    "דורש תואר גמור",
-    "היברידי / מהבית"
-   ],
-   "cv": "tech",
-   "first_seen": "2026-10-28",
-   "owner_only": false
-  },
-  {
    "key": "comeet:DRS RADA:CA.37A",
    "source": "comeet",
    "origin": "board",
@@ -1473,7 +1438,7 @@
    "title": "Junior Data Analyst",
    "location": "Netanya",
    "region": "center",
-   "url": "https://www.drsrada.com/apply?position=CA.37A&-updates",
+   "url": "https://www.drsrada.com/apply?isSdui=true&mt=JgjHJlr0l9fjeFOW7NrUMDl3qUyga0bOzBhw7alq0WV74PlL97H3DobFMcHMusiocY1vz82dubezDs1ACbvh0djLjUmDC0Appmi5ZRasqtVh8zoEpjAv-TF_mO8YAo8WC3wnRtUez9JT3DDl_Pivyq8CLpbe94UX&position=CA.37A&urlhash=IIe8",
    "field": "data",
    "field_label": "דאטה / BI",
    "level": "junior",
@@ -2145,7 +2110,7 @@
    "title": "Data Analyst",
    "location": "Petah-Tikva, Israel, Petah Tikva",
    "region": "center",
-   "url": "https://www.global-e.com/jobs/10-379",
+   "url": "https://www.global-e.com/careers/10-379/",
    "field": "data",
    "field_label": "דאטה / BI",
    "level": "possible",

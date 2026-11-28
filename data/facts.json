@@ -181,20 +181,6 @@
   "min_study_year": null,
   "v": 10
  },
- "comeet:Fetcherr:40.F62": {
-  "years": 1,
-  "employment": "full",
-  "hybrid": true,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 10
- },
  "comeet:CommIT:2D.375": {
   "years": 1,
   "employment": "full",
