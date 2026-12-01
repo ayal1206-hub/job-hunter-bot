@@ -2276,5 +2276,19 @@
   "final_year": false,
   "min_study_year": null,
   "v": 10
+ },
+ "comeet:Kela:3E.577": {
+  "years": 5,
+  "employment": "full",
+  "hybrid": false,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 10
  }
 }
