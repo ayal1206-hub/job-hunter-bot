@@ -2151,20 +2151,6 @@
   "min_study_year": null,
   "v": 10
  },
- "greenhouse:AppsFlyer:8964692002": {
-  "years": 3,
-  "employment": "full",
-  "hybrid": true,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 10
- },
  "comeet:Fetcherr:6D.473": {
   "years": 4,
   "employment": "full",
@@ -2282,6 +2268,20 @@
   "employment": "full",
   "hybrid": false,
   "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 10
+ },
+ "comeet:AllCloud:90.570": {
+  "years": 3,
+  "employment": "full",
+  "hybrid": true,
+  "degree": "bsc_done",
   "min_gpa": null,
   "years_left": null,
   "other_field": false,

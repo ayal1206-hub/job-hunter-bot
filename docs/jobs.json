@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:56:50+00:00",
+ "generated_at": "2026-12-01T11:17:01+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8906173",
@@ -865,6 +865,41 @@
    "owner_only": false
   },
   {
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8924357",
+   "source": "alljob",
+   "origin": "email",
+   "company": "VIP אבטחה",
+   "title": "ינשוף לילה? לרשת פארם בבאר שבע דרוש /ה שומר /ת (ללא נשק) - משמרות לילה. עבודה מיידית! 44 לשעה",
+   "location": "קרית גת, אופקים, עומר, מיתר ובאר שבע",
+   "region": "south",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8924357",
+   "field": "security",
+   "field_label": "אבטחה",
+   "level": "possible",
+   "employment": "part",
+   "years": null,
+   "hybrid": false,
+   "degree": null,
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": 5,
+   "tier": "good",
+   "reasons": [
+    "בלי רמה מוגדרת",
+    "משרה חלקית",
+    "בדרום",
+    "תחום שבחרת"
+   ],
+   "cv": "general",
+   "first_seen": "2026-12-01",
+   "owner_only": true
+  },
+  {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8916328",
    "source": "alljob",
    "origin": "email",
@@ -1077,7 +1112,7 @@
    "title": "NOC Engineer- Student Position",
    "location": "Petah-Tikva, Israel, Petah Tikva",
    "region": "center",
-   "url": "https://www.global-e.com/careers/bc-84d/",
+   "url": "https://www.global-e.com/fr/careers/bc-84d/",
    "field": "support",
    "field_label": "תמיכה / IT",
    "level": "student",
@@ -2175,7 +2210,7 @@
    "title": "Data Analyst",
    "location": "Petah-Tikva, Israel, Petah Tikva",
    "region": "center",
-   "url": "https://www.global-e.com/careers/10-379/",
+   "url": "https://www.global-e.com/jobs/10-379",
    "field": "data",
    "field_label": "דאטה / BI",
    "level": "possible",
