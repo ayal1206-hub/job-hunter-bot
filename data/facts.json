@@ -723,20 +723,6 @@
   "min_study_year": null,
   "v": 10
  },
- "comeet:AllCloud:08.470": {
-  "years": 1,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 10
- },
  "comeet:AllCloud:09.E62": {
   "years": null,
   "employment": "full",
