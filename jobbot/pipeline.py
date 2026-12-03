@@ -81,7 +81,10 @@ def board_entries(jobs: list[Job], cfg: dict, facts_cache: dict, today: str,
             facts_cache[job.key] = facts_to_dict(facts)
         if drop_reason(facts, cfg):
             continue
+        # "Israel" alone says nothing; titles often carry the city ("Technician - Masmiya").
         region = region_of(job.location, cfg) or "any"
+        if region == "any":
+            region = region_of(job.title, cfg) or "any"
         entries.append(_entry(job.key, job.source, job.company, job.title, job.location, region,
                               job.url, match.track, FIELD_LABELS.get(match.track, match.track_label),
                               match, facts, today, "board",

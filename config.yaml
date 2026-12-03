@@ -8,14 +8,14 @@ regions:
   south:
     label: "דרום"
     places: [south district, southern district, beer sheva, be'er sheva, beersheba, beer-sheva, ashkelon, ashdod, sderot, netivot, kiryat gat,
-             ofakim, dimona, arad, eilat, yeruham, kiryat malachi, gan yavne, yavne,
-             באר שבע, אשקלון, אשדוד, שדרות, נתיבות, קרית גת, קריית גת, אופקים, דימונה, ערד, אילת, ירוחם, יבנה]
+             ofakim, dimona, arad, masmiya, mesmiya, re'em, kiryat malakhi, gedera, eilat, yeruham, kiryat malachi, gan yavne, yavne,
+             באר שבע, אשקלון, אשדוד, שדרות, נתיבות, קרית גת, קריית גת, אופקים, דימונה, ערד, אילת, ירוחם, יבנה, מסמיה, קריית מלאכי, קרית מלאכי, גדרה]
   center:
     label: "מרכז"
     places: [central district, center district, jerusalem district, tel aviv, tel-aviv, gush dan, ramat gan, givatayim, herzliya, petah tikva, petach tikva, holon,
              bnei brak, bat yam, rishon, rehovot, ness ziona, nes ziona, raanana, ra'anana, kfar saba,
              hod hasharon, netanya, modiin, modi'in, lod, ramla, rosh haayin, rosh ha'ayin, yehud, airport,
-             or yehuda, kiryat ono, jerusalem, beit shemesh, shoham, be'er ya'akov,
+             or yehuda, kiryat ono, jerusalem, beit shemesh, bet shemesh, shoham, be'er ya'akov,
              תל אביב, רמת גן, גבעתיים, הרצליה, פתח תקווה, פתח תקוה, חולון, בני ברק, בת ים, ראשון לציון,
              רחובות, נס ציונה, רעננה, כפר סבא, הוד השרון, נתניה, מודיעין, לוד, רמלה, ראש העין, יהוד,
              קרית אונו, ירושלים, בית שמש, שוהם, באר יעקב]
@@ -36,7 +36,7 @@ tracks:
     keywords: [qa, quality assurance, tester, testing, test engineer, test automation, verification, validation, בודק תוכנה, בודקת תוכנה, בודק/ת תוכנה, בדיקות תוכנה, בדיקות QA]
   support:
     label: "Tech Support / IT"
-    keywords: [support, helpdesk, help desk, service desk, it technician, it specialist, it administrator, noc, system administrator, sysadmin, technical operations, תמיכה, תומך, תומכ, טכנאי, הלפדסק, מחשבים]
+    keywords: [support, helpdesk, help desk, technician, data center, datacenter, service desk, it technician, it specialist, it administrator, noc, system administrator, sysadmin, technical operations, תמיכה, תומך, תומכ, טכנאי, הלפדסק, מחשבים]
   cyber:
     label: "Cyber Security"
     keywords: [cyber, security analyst, security engineer, security researcher, application security, appsec, soc, pentest, penetration, threat, incident response, malware, vulnerability, grc, סייבר, אבטחת מידע]
@@ -70,8 +70,8 @@ general_fields:
     keywords: [מזכיר, מזכירה, אדמיניסטרציה, אדמיניסטרטיבי, משרד, פקיד, פקידה, office, admin, back office, בק אופיס, בק-אופיס, קבלה, רכז, רכזת]
 
 # Title words that mark a job as student / entry level.
-student_keywords: [student, intern, internship, סטודנט, סטודנטית, משרת סטודנט]
-junior_keywords: [junior, entry level, entry-level, graduate, ג'וניור, גוניור, ללא ניסיון]
+student_keywords: [student, intern, internship, early talent, סטודנט, סטודנטית, משרת סטודנט]
+junior_keywords: [junior, entry level, entry-level, early career, graduate, ג'וניור, גוניור, ללא ניסיון]
 
 # Title words that disqualify a job.
 exclude_keywords: [senior, sr, expert, experienced, lead, principal, staff, manager, head of, director, architect, vp, team leader, בכיר, ראש צוות, מנהל]
@@ -105,7 +105,8 @@ email_alerts:
   enabled: true
   # LinkedIn: create Job Alerts on linkedin.com/jobs (they arrive from jobalerts-noreply@linkedin.com).
   # AllJobs sends from Alljobs@alljob.co.il (no "s").
-  senders: [alljob.co.il, drushim.co.il, jobmaster.co.il, jobalerts-noreply@linkedin.com]
+  # myworkday.com: job alerts from careers sites on Workday (NVIDIA and others), which don't allow scanning.
+  senders: [alljob.co.il, drushim.co.il, jobmaster.co.il, jobalerts-noreply@linkedin.com, myworkday.com]
   # Jobs whose title matches no tech track or general field (sales, call centres) are skipped.
   keep_other_fields: false
   # Mark handled alert emails as read in Gmail (emails with no jobs found stay unread).
@@ -137,6 +138,7 @@ companies:
     - {name: Forter, token: forter}
     - {name: Transmit Security, token: transmitsecurity}
     - {name: Via, token: via}
+    - {name: Nebius, token: nebius}   # AI data centers in Israel (Beit Shemesh, Masmiya), NVIDIA partner
   lever: []
   # comeet: slug + uid from the careers page URL comeet.com/jobs/<slug>/<uid>
   comeet:
