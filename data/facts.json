@@ -695,20 +695,6 @@
   "min_study_year": null,
   "v": 10
  },
- "comeet:AllCloud:09.E62": {
-  "years": null,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 10
- },
  "comeet:DRS RADA:1E.864": {
   "years": 3,
   "employment": "full",
@@ -2264,6 +2250,34 @@
   "v": 10
  },
  "comeet:KPMG Israel:40.67F": {
+  "years": 3,
+  "employment": "full",
+  "hybrid": false,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 10
+ },
+ "comeet:Kela:71.673": {
+  "years": 3,
+  "employment": "full",
+  "hybrid": true,
+  "degree": "bsc_done",
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 10
+ },
+ "comeet:KPMG Israel:61.67F": {
   "years": 3,
   "employment": "full",
   "hybrid": false,
