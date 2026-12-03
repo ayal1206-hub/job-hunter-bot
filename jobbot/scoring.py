@@ -105,7 +105,15 @@ _STUDY_YEAR_HE = re.compile(r"שנה\s+([אבגד])\s*['׳]")
 _ORD = {"first": 1, "1st": 1, "second": 2, "2nd": 2, "third": 3, "3rd": 3, "fourth": 4, "4th": 4,
         "א": 1, "ב": 2, "ג": 3, "ד": 4}
 DEGREE_YEARS = 3
-FACTS_VERSION = 10   # bump when extract_facts learns something new, so cached facts are re-read
+# "We do not sponsor visas", "must be authorized to work in the US", "US citizenship required"
+_NO_SPONSORSHIP = re.compile(
+    r"(?:not|unable to|cannot|can't|won't|will not)\s+(?:be\s+able\s+to\s+)?(?:provide|offer|support)?\s*"
+    r"(?:visa\s+|immigration\s+|employment\s+)?sponsor|without\s+(?:the\s+need\s+for\s+)?(?:current\s+or\s+future\s+)?"
+    r"(?:visa\s+|employment\s+)?sponsorship|authori[sz]ed\s+to\s+work\s+in\s+the\s+(?:united\s+states|u\.?s\.?)|"
+    r"permitted\s+to\s+work\s+in\s+the\s+(?:job'?s\s+)?location|(?:legally\s+)?eligible\s+to\s+work\s+in\s+the\s+(?:united\s+states|u\.?s)|"
+    r"u\.?s\.?\s+citizen|security\s+clearance|enrolled\s+(?:in|at)\s+an?\s+(?:accredited\s+)?(?:u\.?s\.?|american)\s+(?:college|university)",
+    re.I)
+FACTS_VERSION = 12   # bump when extract_facts learns something new, so cached facts are re-read
 
 
 @dataclass
@@ -119,6 +127,7 @@ class Facts:
     other_field: bool = False        # only for students of another discipline (accounting, law...)
     remote: bool = False             # can be done from home
     relocation: bool = False         # housing / travel paid by the employer
+    no_sponsorship: bool = False     # abroad: no visa sponsorship / local work authorization required
     final_year: bool = False         # only for students in their final year
     min_study_year: int | None = None  # lowest year of studies accepted ("third-year students")
 
@@ -228,7 +237,8 @@ def extract_facts(title: str, description: str, level: str) -> Facts:
                  degree=required_degree(text), min_gpa=required_gpa(text),
                  years_left=required_years_left(text), other_field=bool(_OTHER_FIELD_ONLY.search(text)),
                  final_year=bool(_FINAL_YEAR.search(text)), min_study_year=required_study_year(text),
-                 remote=bool(_REMOTE.search(text)), relocation=bool(_RELOCATION.search(text)))
+                 remote=bool(_REMOTE.search(text)), relocation=bool(_RELOCATION.search(text)),
+                 no_sponsorship=bool(_NO_SPONSORSHIP.search(text)))
 
 
 GENERAL_FIELDS = ("security", "lifeguard", "office", "government")
@@ -292,4 +302,4 @@ def facts_from_dict(d: dict) -> Facts:
                  degree=d.get("degree"), min_gpa=d.get("min_gpa"), years_left=d.get("years_left"),
                  other_field=bool(d.get("other_field")), final_year=bool(d.get("final_year")),
                  min_study_year=d.get("min_study_year"), remote=bool(d.get("remote")),
-                 relocation=bool(d.get("relocation")))
+                 relocation=bool(d.get("relocation")), no_sponsorship=bool(d.get("no_sponsorship")))

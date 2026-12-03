@@ -5,7 +5,7 @@ from datetime import date, datetime, timedelta, timezone
 
 from .details import fetch_description, page_to_text
 from .email_alerts import AlertEmail
-from .filters import Match, _any, evaluate, region_of
+from .filters import Match, _any, abroad_region, evaluate, region_of
 from .models import Job
 from .scoring import FACTS_VERSION, extract_facts, facts_from_dict, facts_to_dict, owner_block, score, years_until
 
@@ -82,7 +82,9 @@ def board_entries(jobs: list[Job], cfg: dict, facts_cache: dict, today: str,
         if drop_reason(facts, cfg):
             continue
         # "Israel" alone says nothing; titles often carry the city ("Technician - Masmiya").
-        region = region_of(job.location, cfg) or "any"
+        region = region_of(job.location, cfg) or abroad_region(job.location, cfg) or "any"
+        if region in (cfg.get("abroad") or {}) and facts.no_sponsorship:
+            continue   # abroad internship that needs local work authorization
         if region == "any":
             region = region_of(job.title, cfg) or "any"
         entries.append(_entry(job.key, job.source, job.company, job.title, job.location, region,
@@ -166,6 +168,8 @@ def alert_reason(e: dict) -> str | None:
         return None
     if e.get("region") == "south":
         return "בדרום"
+    if e.get("region") == "usa":
+        return "התמחות בארה״ב (לבדוק ויזת J-1)"
     if e.get("remote"):
         return "מהבית"
     if e.get("region") == "center" and e.get("relocation"):

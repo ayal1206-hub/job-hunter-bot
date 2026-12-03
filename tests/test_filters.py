@@ -94,3 +94,32 @@ def test_hot_message_escapes_html():
     assert "QA &lt;Student&gt;" in text
     assert 'href="https://x.com/?a=1&amp;b=2"' in text
     assert "Tech (English)" in text and 'href="https://app/"' in text
+
+
+def test_us_internships_kept_but_not_us_full_time_jobs():
+    import yaml
+    from pathlib import Path
+    from jobbot.filters import evaluate
+    from jobbot.models import Job
+    cfg = yaml.safe_load((Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8"))
+    mk = lambda t, loc: Job("greenhouse", "X", t, t, loc, "https://x", "")
+    assert evaluate(mk("Software Engineering Intern", "New York, NY"), cfg)[0].level == "student"
+    assert evaluate(mk("QA Engineer", "New York, NY"), cfg)[0] is None
+    assert evaluate(mk("Software Engineering Intern", "London, UK"), cfg)[0] is None
+    assert evaluate(mk("Software Engineering Intern", "Berlin, Germany"), cfg)[0] is None   # "ny" inside Germany
+
+
+def test_us_internship_needing_work_authorization_is_dropped():
+    import yaml
+    from pathlib import Path
+    from jobbot.models import Job
+    from jobbot.pipeline import board_entries, alert_reason
+    cfg = yaml.safe_load((Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8"))
+    mk = lambda t, d: Job("greenhouse", "X", t, t, "New York, NY", "https://x/" + t, d)
+    out = {e["title"]: e for e in board_entries(
+        [mk("Software Engineering Intern", "Summer 2027 internship for CS students."),
+         mk("Data Intern", "Candidates must be authorized to work in the United States without sponsorship.")],
+        cfg, {}, "2026-12-03", fetch=lambda u: "")}
+    assert list(out) == ["Software Engineering Intern"]
+    assert out["Software Engineering Intern"]["region"] == "usa"
+    assert alert_reason(out["Software Engineering Intern"]) == "התמחות בארה״ב (לבדוק ויזת J-1)"

@@ -36,6 +36,15 @@ def region_of(location: str, cfg: dict) -> str | None:
     return None
 
 
+def abroad_region(location: str, cfg: dict) -> str | None:
+    """'usa' etc. for a location in one of the abroad regions (internships only), else None."""
+    loc = (location or "").lower()
+    for name, region in (cfg.get("abroad") or {}).items():
+        if any(place.lower() in loc for place in region["places"]):
+            return name
+    return None
+
+
 def location_ok(location: str, cfg: dict) -> bool:
     return region_of(location, cfg) is not None
 
@@ -51,8 +60,11 @@ def evaluate(job: Job, cfg: dict) -> tuple[Match | None, str]:
     """Return (match, reason). reason explains a rejection, or is 'match'."""
     title = job.title.lower()
 
+    abroad = False
     if not location_ok(job.location, cfg):
-        return None, "outside area"
+        if not abroad_region(job.location, cfg):
+            return None, "outside area"
+        abroad = True   # kept only if it turns out to be a student position (checked below)
     if _any(title, cfg["exclude_keywords"]):
         return None, "senior / lead / manager"
 
@@ -70,6 +82,8 @@ def evaluate(job: Job, cfg: dict) -> tuple[Match | None, str]:
     else:
         return None, f"not student/junior ({track or 'no track'})"
 
+    if abroad and level != "student":
+        return None, "abroad, not an internship"
     if track is None:
         # A student job outside our tracks (e.g. "Student - Finance") is not relevant.
         return None, f"{level}, but not a tech track"

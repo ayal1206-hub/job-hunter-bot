@@ -25,6 +25,17 @@ regions:
              hadera, migdal haemek, kiryat shmona, zichron, matam,
              חיפה, יקנעם, נצרת, כרמיאל, טבריה, עפולה, נהריה, עכו, קיסריה, חדרה, מגדל העמק, קרית שמונה, זכרון]
 
+# Abroad: only internships / student positions are kept here (a J-1 intern visa is possible
+# while studying in Israel; F-1 + CPT after a transfer). Jobs that say they don't sponsor
+# visas or need US work authorization are dropped.
+abroad:
+  usa:
+    label: "ארה״ב"
+    places: [new york, nyc, brooklyn, manhattan, ", ny", jersey city, hoboken, new jersey, ", nj",
+             miami, florida, boston, san francisco, bay area, palo alto, mountain view, san jose, sunnyvale,
+             santa clara, seattle, austin, chicago, los angeles, washington, united states, usa, "remote - us",
+             "remote, us", "us remote", "(us)"]
+
 # A location that only says "Israel" (no city) or remote is kept, with region "any".
 accept_country_only: true
 
@@ -138,7 +149,10 @@ companies:
     - {name: Forter, token: forter}
     - {name: Transmit Security, token: transmitsecurity}
     - {name: Via, token: via}
-    - {name: Nebius, token: nebius}   # AI data centers in Israel (Beit Shemesh, Masmiya), NVIDIA partner
+    - {name: Nebius, token: nebius}
+    # NYC-based, large summer internship programs (US internships only; Israel roles if any)
+    - {name: Datadog, token: datadog}
+    - {name: MongoDB, token: mongodb}   # AI data centers in Israel (Beit Shemesh, Masmiya), NVIDIA partner
   lever: []
   # comeet: slug + uid from the careers page URL comeet.com/jobs/<slug>/<uid>
   comeet:

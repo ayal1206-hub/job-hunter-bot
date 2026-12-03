@@ -341,3 +341,12 @@ def test_reposted_jobs_show_once():
     assert len(backoffice) == 1
     assert backoffice[0]["key"].endswith("8908774") and backoffice[0]["first_seen"] == "2026-11-17"
     assert len(out) == 2
+
+
+def test_no_sponsorship_phrasings():
+    from jobbot.scoring import _NO_SPONSORSHIP as r
+    for t in ["We are unable to sponsor visas for this role", "must be authorized to work in the United States",
+              "Work authorization: Permitted to work in the job's location", "without the need for visa sponsorship",
+              "Must be currently enrolled in a U.S. university", "U.S. citizenship required"]:
+        assert r.search(t), t
+    assert not r.search("Summer 2027 internship, open to students worldwide; visa support available")
