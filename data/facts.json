@@ -2606,5 +2606,20 @@
   "final_year": false,
   "min_study_year": null,
   "v": 12
+ },
+ "greenhouse:Riskified:8934820002": {
+  "years": 5,
+  "employment": "full",
+  "hybrid": true,
+  "degree": "bsc_done",
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": true,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
  }
 }
