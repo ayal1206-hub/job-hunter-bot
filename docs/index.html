@@ -66,6 +66,24 @@
   .empty { text-align: center; color: var(--hint); padding: 40px 0; }
   .btn.dismiss { flex: 0 0 auto; background: transparent; color: var(--hint); border: 1px solid var(--line); padding: 10px 12px; }
   .hidden-link { background: none; border: 0; color: var(--hint); font: inherit; font-size: 13px; text-decoration: underline; cursor: pointer; padding: 8px 0; align-self: center; }
+  .sheet-bg { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; }
+  .sheet {
+    width: 100%; background: var(--bg); color: var(--text); border-radius: 16px 16px 0 0;
+    padding: 16px 16px calc(16px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 10px;
+  }
+  .sheet h2 { margin: 0; font-size: 17px; }
+  .sheet p { margin: 0; color: var(--hint); font-size: 13px; }
+  .sheet .reasons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .sheet .reasons button, .sheet .skip {
+    min-height: 44px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg2);
+    color: var(--text); font: inherit; font-size: 14px; cursor: pointer; padding: 8px;
+  }
+  .sheet .skip { background: transparent; color: var(--hint); }
+  .learned { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+  .learned h3 { margin: 0; font-size: 15px; }
+  .learned .rule { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 14px; }
+  .learned .rule small { color: var(--hint); display: block; }
+  .learned .rule button { background: none; border: 1px solid var(--line); color: var(--hint); border-radius: 8px; font: inherit; font-size: 13px; padding: 6px 10px; min-height: 36px; cursor: pointer; flex: 0 0 auto; }
   .toast {
     position: fixed; inset-inline: 16px; bottom: 16px; z-index: 10; display: flex; align-items: center; gap: 12px;
     justify-content: space-between; background: var(--text); color: var(--bg); border-radius: 12px; padding: 12px 14px;
@@ -141,9 +159,125 @@ function toast(text, undo) {
   toastTimer = setTimeout(() => t.remove(), 5000);
 }
 
+// ---------- Learning from "not relevant to me" ----------
+// Same rules as jobbot/learning.py: a reason given again and again becomes a rule that hides
+// similar jobs; a single mark only pushes similar jobs down the list.
+const REASONS = {
+  far:     { label: "רחוק מדי", attr: "region", need: 2 },
+  field:   { label: "לא התחום שלי", attr: "field", need: 2 },
+  req:     { label: "הדרישות לא מתאימות", attr: "level", need: 3 },
+  company: { label: "החברה לא מעניינת", attr: "company", need: 1 },
+  hours:   { label: "שעות / היקף לא מתאים", attr: "employment", need: 2 },
+  other:   { label: "אחר", attr: null, need: 0 },
+};
+const LEVELS = { student: "משרות סטודנט", junior: "משרות ג'וניור", possible: "משרות בלי רמה מוגדרת" };
+const PENALTY = 2;
+let feedback = store.get("fb") || [];          // marks made in this app
+let serverFeedback = [];                        // marks made on Telegram alerts (from jobs.json)
+let forgotten = new Set(store.get("fbforget") || []);
+let showLearned = false;
+let rules = [];
+
+function learn() {
+  const counts = new Map();
+  for (const f of [...serverFeedback, ...feedback]) {
+    const r = REASONS[f.reason]; if (!r || !r.attr || !f[r.attr]) continue;
+    const id = `${f.reason}|${r.attr}|${f[r.attr]}`;
+    counts.set(id, (counts.get(id) || 0) + 1);
+  }
+  rules = [...counts].map(([id, count]) => {
+    const [reason, attr, value] = id.split("|");
+    let need = REASONS[reason].need;
+    if (attr === "region" && value === "south") need = Math.max(need, 3);   // home region: slower to hide
+    return { id, reason, attr, value, count, active: count >= need && !forgotten.has(id) };
+  }).filter(r => !forgotten.has(r.id) || r.active === false);
+}
+const blockedBy = j => applied.has(j.key) ? null : rules.find(r => r.active && j[r.attr] === r.value);
+const penalty = j => rules.filter(r => !r.active && !forgotten.has(r.id) && j[r.attr] === r.value)
+                          .reduce((s, r) => s + PENALTY * r.count, 0);
+
+function valueLabel(attr, value) {
+  if (attr === "region") return (REGIONS.find(r => r[0] === value) || [, value])[1];
+  if (attr === "employment") return "משרה " + ((EMPLOYMENT.find(e => e[0] === value) || [, value])[1]);
+  if (attr === "field") return (knownFields.find(f => f[0] === value) || [, value])[1];
+  if (attr === "level") return LEVELS[value] || value;
+  return value;
+}
+function ruleText(r) {
+  const v = valueLabel(r.attr, r.value);
+  return { region: `משרות ב${v}`, field: `משרות בתחום ${v}`, company: `משרות ב-${v}`,
+           employment: v, level: v }[r.attr] || v;
+}
+
+function saveFeedback() {
+  // CloudStorage values are capped at 4096 chars: keep the newest marks, short fields.
+  let arr = feedback.slice(-60);
+  while (JSON.stringify(arr).length > 4000) arr = arr.slice(1);
+  feedback = arr; store.set("fb", arr);
+  try { if (cloudOk()) tg.CloudStorage.setItem("fb", JSON.stringify(arr)); } catch {}
+}
+function saveForgotten() {
+  const arr = [...forgotten].slice(-80); store.set("fbforget", arr);
+  try { if (cloudOk()) tg.CloudStorage.setItem("fbforget", JSON.stringify(arr)); } catch {}
+}
+function cloudLoadLearning() {
+  if (!cloudOk()) return;
+  try {
+    tg.CloudStorage.getItems(["fb", "fbforget"], (err, vals) => {
+      if (err || !vals) return;
+      try { if (vals.fb) { const c = JSON.parse(vals.fb); if (c.length > feedback.length) feedback = c; } } catch {}
+      try { if (vals.fbforget) JSON.parse(vals.fbforget).forEach(k => forgotten.add(k)); } catch {}
+      learn(); render();
+    });
+  } catch {}
+}
+
+function forget(r) {
+  forgotten.add(r.id); saveForgotten(); learn(); render();
+}
+
+function record(j, reason) {
+  const before = new Set(rules.filter(r => r.active).map(r => r.id));
+  feedback.push({ reason, field: j.field, company: (j.company || "").slice(0, 40), region: j.region,
+                  employment: j.employment, level: j.level, d: new Date().toISOString().slice(0, 10) });
+  saveFeedback(); learn();
+  return rules.find(r => r.active && !before.has(r.id));
+}
+
 function dismiss(j) {
-  hidden.add(j.key); saveHidden(); render();
-  toast("המשרה הוסתרה", () => { hidden.delete(j.key); saveHidden(); render(); });
+  const bg = el("div", { class: "sheet-bg", onclick: e => { if (e.target === bg) bg.remove(); } });
+  const choose = reason => {
+    bg.remove();
+    hidden.add(j.key); saveHidden();
+    const rule = reason ? record(j, reason) : null;
+    render();
+    if (rule) toast(`למדתי: לא אציג יותר ${ruleText(rule)}`, () => forget(rule));
+    else toast("המשרה הוסתרה", () => { hidden.delete(j.key); saveHidden(); render(); });
+  };
+  bg.append(el("div", { class: "sheet", role: "dialog", "aria-label": "למה המשרה לא רלוונטית" },
+    el("h2", {}, "למה זה לא רלוונטי?"),
+    el("p", {}, "ככה אלמד מה לא להציג לך. אחרי כמה סימונים דומים, משרות כאלה יוסתרו לבד."),
+    el("div", { class: "reasons" }, ...Object.entries(REASONS).map(([k, r]) =>
+      el("button", { type: "button", onclick: () => choose(k) }, r.label))),
+    el("button", { class: "skip", type: "button", onclick: () => choose(null) }, "רק להסתיר, בלי סיבה"),
+  ));
+  document.body.append(bg);
+}
+
+function learnedPanel(autoCount) {
+  const shownRules = rules.filter(r => !forgotten.has(r.id)).sort((a, b) => b.active - a.active || b.count - a.count);
+  if (!shownRules.length) return null;
+  return el("div", { class: "learned" },
+    el("h3", {}, "מה למדתי מהסימונים שלך"),
+    ...shownRules.map(r => el("div", { class: "rule" },
+      el("div", {}, `${REASONS[r.reason].label}: ${ruleText(r)}`,
+        el("small", {}, r.active ? `מוסתרות אוטומטית · ${r.count} סימונים`
+                                 : `יורדות בדירוג · ${r.count} מתוך ${r.attr === "region" && r.value === "south" ? 3 : REASONS[r.reason].need} סימונים עד הסתרה`)),
+      el("button", { type: "button", onclick: () => forget(r) }, "שכח"))),
+    autoCount ? el("button", { class: "hidden-link", type: "button",
+        onclick: () => { showLearned = !showLearned; render(); } },
+      showLearned ? "הסתר שוב" : `${autoCount} משרות הוסתרו לפי מה שלמדתי · הצג`) : null,
+  );
 }
 
 function el(tag, attrs = {}, ...kids) {
@@ -168,6 +302,7 @@ function matches(j, skip) {
 
   if (filters.hideApplied && applied.has(j.key)) return false;
   if (hidden.has(j.key) !== showHidden) return false;   // "not relevant" jobs only in the hidden view
+  if (!showHidden && !showLearned && blockedBy(j)) return false;   // hidden by what was learned
   return true;
 }
 
@@ -249,8 +384,11 @@ function render() {
   const fields = [...fieldMap.entries()].filter(([k]) => k !== "other" || jobs.some(j => j.field === "other"));
   chipRow("f-field", "field", fields);
   extraRow();
-  const shown = jobs.filter(j => matches(j));
+  const shown = jobs.filter(j => matches(j))
+    .map((j, i) => [j, (j.score || 0) - penalty(j), i])
+    .sort((a, b) => b[1] - a[1] || a[2] - b[2]).map(x => x[0]);
   const hiddenCount = jobs.filter(j => hidden.has(j.key)).length;
+  const autoCount = jobs.filter(j => !hidden.has(j.key) && blockedBy(j)).length;
   if (showHidden && !hiddenCount) showHidden = false;
   const list = document.getElementById("list");
   const toggle = hiddenCount ? el("button", { class: "hidden-link", type: "button",
@@ -259,6 +397,7 @@ function render() {
   list.replaceChildren(
     el("div", { class: "count" }, showHidden ? `${shown.length} משרות שהסתרת` : `${shown.length} משרות`),
     ...(shown.length ? shown.map(card) : [el("div", { class: "empty" }, "אין משרות שמתאימות לסינון הזה")]),
+    showHidden ? null : learnedPanel(autoCount),
     toggle,
   );
 }
@@ -268,10 +407,12 @@ fetch("jobs.json?t=" + Date.now())
   .then(data => {
     jobs = data.jobs || [];
     knownFields = data.fields || [];
+    serverFeedback = (data.learned && data.learned.feedback) || [];
+    learn();
     const d = new Date(data.generated_at);
     document.getElementById("updated").textContent =
       "עודכן " + d.toLocaleString("he-IL", { day: "numeric", month: "numeric", hour: "2-digit", minute: "2-digit" });
-    render(); cloudLoadApplied();
+    render(); cloudLoadApplied(); cloudLoadLearning();
   })
   .catch(() => {
     document.getElementById("list").replaceChildren(el("div", { class: "empty" }, "לא הצלחתי לטעון את המשרות. נסה שוב בעוד רגע."));

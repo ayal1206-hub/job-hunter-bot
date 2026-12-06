@@ -39,24 +39,18 @@ class Telegram:
     def enabled(self) -> bool:
         return bool(self.token and self.chat_id)
 
-    def send(self, text: str) -> None:
+    def send(self, text: str, reply_markup: dict | None = None) -> None:
         if not self.enabled:
             print("--- (dry run, Telegram not configured) ---")
             print(text)
             return
-        resp = requests.post(
-            API.format(token=self.token),
-            json={
-                "chat_id": self.chat_id,
-                "text": text,
-                "parse_mode": "HTML",
-                "disable_web_page_preview": True,
-            },
-            timeout=20,
-        )
+        payload = {"chat_id": self.chat_id, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}
+        if reply_markup:
+            payload["reply_markup"] = reply_markup
+        resp = requests.post(API.format(token=self.token), json=payload, timeout=20)
         if resp.status_code == 429:
             retry = resp.json().get("parameters", {}).get("retry_after", 5)
             time.sleep(retry)
-            return self.send(text)
+            return self.send(text, reply_markup)
         resp.raise_for_status()
         time.sleep(1)  # stay well under Telegram's rate limits

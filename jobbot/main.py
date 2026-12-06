@@ -18,6 +18,7 @@ from pathlib import Path
 
 import yaml
 
+from . import learning
 from .email_alerts import fetch_alert_emails, mark_as_read
 from .pipeline import alert_reason, board_entries, email_entries, merge, signature, state
 from .scoring import tier_emoji
@@ -121,16 +122,33 @@ def build(cfg: dict, today: str) -> tuple[list[dict], list[str], int]:
 def run(cfg: dict) -> int:
     today = date.today().isoformat()
     entries, failures, scanned = build(cfg, today)
-    _save_json(JOBS_PATH, state(entries, cfg))
-
     telegram = Telegram(os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID"))
+
+    # "Not relevant" taps on earlier alerts -> rules (see learning.py). The rules travel to the
+    # app inside jobs.json and stop alerts for jobs they hide.
+    feedback, alerted = learning.load_feedback(), learning.load_alerts()
+    if telegram.enabled:
+        try:
+            n = learning.collect_telegram_feedback(telegram.token, telegram.chat_id, alerted, feedback, today)
+            print(f"Feedback: {n} new 'not relevant' mark(s) from Telegram")
+        except Exception as exc:   # never break the run
+            print(f"Feedback: could not read Telegram ({type(exc).__name__}: {exc})")
+    learning.save_feedback(feedback)
+    learning.save_alerts(alerted)   # both files always exist, for the commit step
+    rules = learning.learn(feedback["items"])
+    data = state(entries, cfg)
+    data["learned"] = {"rules": rules, "feedback": feedback["items"][-200:]}
+    _save_json(JOBS_PATH, data)
+
     seen = load_seen()
     # Only the very best matches are sent (see alert_reason); the rest are in the app.
     # A repost of an already-alerted job (same title/company/place, new link) isn't sent again.
-    hot = [e for e in entries if alert_reason(e) and e["key"] not in seen and "sig:" + signature(e) not in seen] \
-        if cfg.get("python_alerts", True) else []
+    hot = [e for e in entries if alert_reason(e) and e["key"] not in seen and "sig:" + signature(e) not in seen
+           and not learning.blocked_by(e, rules)] if cfg.get("python_alerts", True) else []
     for e in hot:
-        telegram.send(format_hot(e, cfg.get("app_url")))
+        telegram.send(format_hot(e, cfg.get("app_url")), reply_markup=learning.reason_keyboard(e["key"]))
+        alerted[learning.job_id(e["key"])] = {**learning.snapshot(e), "date": today}
+        learning.save_alerts(alerted)
         seen[e["key"]] = seen["sig:" + signature(e)] = today
         save_seen(seen)  # save after each send so a crash never re-sends
     # Everything else is shown in the app; mark it so it never triggers an alert later.
