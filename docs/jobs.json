@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:49:29+00:00",
+ "generated_at": "2026-12-08T07:55:11+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8928309",
@@ -769,39 +769,6 @@
    ],
    "cv": "tech",
    "first_seen": "2026-12-03",
-   "owner_only": false
-  },
-  {
-   "key": "comeet:Samsung Israel:EF.07A",
-   "source": "comeet",
-   "origin": "board",
-   "company": "Samsung Israel",
-   "title": "Algorithm's Infrastructure Student",
-   "location": "Tel Aviv-Yafo, Samsung Israel R&D Center- SIRC",
-   "region": "center",
-   "url": "https://www.comeet.com/jobs/samsung/D4.005/algorithms-infrastructure-student/EF.07A",
-   "field": "devops",
-   "field_label": "DevOps / ענן",
-   "level": "student",
-   "employment": "student",
-   "years": null,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": 2,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": true,
-   "score": 1,
-   "tier": "long",
-   "reasons": [
-    "משרת סטודנט",
-    "דורש עוד 2+ שנות לימוד"
-   ],
-   "cv": "tech",
-   "first_seen": "2026-11-01",
    "owner_only": false
   },
   {

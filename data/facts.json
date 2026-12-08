@@ -1379,21 +1379,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Samsung Israel:EF.07A": {
-  "years": null,
-  "employment": "student",
-  "hybrid": false,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": 2,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Samsung Israel:8D.272": {
   "years": 3,
   "employment": "full",
@@ -2626,6 +2611,21 @@
   "years": 3,
   "employment": "full",
   "hybrid": false,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:KPMG Israel:C3.67D": {
+  "years": 4,
+  "employment": "full",
+  "hybrid": true,
   "degree": null,
   "min_gpa": null,
   "years_left": null,
