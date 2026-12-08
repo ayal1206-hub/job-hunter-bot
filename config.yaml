@@ -172,3 +172,6 @@ companies:
     - {name: KPMG Israel, slug: somekhchaikin, uid: "f3.007"}
     - {name: Deloitte Israel, slug: deloitte, uid: "F7.00B"}
     - {name: Alma Lasers, slug: almalasers, uid: "67.006"}
+  # talentbrew: career sites on TalentBrew; url = the site's Israel location listing
+  talentbrew:
+    - {name: Palo Alto Networks, url: "https://jobs.paloaltonetworks.com/en/location/israel-jobs/47263/294640/2"}

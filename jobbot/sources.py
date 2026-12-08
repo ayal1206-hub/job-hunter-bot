@@ -173,8 +173,54 @@ def fetch_comeet(company: dict) -> list[Job]:
     raise SourceError("no positions data found in page")
 
 
+_TB_ITEM = re.compile(
+    r'<a[^>]*href="(/[^"]*/job/[^"]+)"[^>]*data-job-id="(\d+)"[^>]*>\s*<h2[^>]*>(.*?)</h2>(.*?)</a>', re.S)
+_TB_LOC = re.compile(r'class="[^"]*result-location[^"]*"[^>]*>(.*?)</span>', re.S)
+
+
+def fetch_talentbrew(company: dict) -> list[Job]:
+    """Career sites on TalentBrew (Radancy), e.g. jobs.paloaltonetworks.com.
+
+    Reads the public location listing (`url`, e.g. .../en/location/israel-jobs/47263/294640/2),
+    page by page (`url/2`, `url/3`...). Their robots.txt only disallows /search-jobs/, which is
+    never used. Descriptions are read later, only for jobs whose title passes the filter."""
+    import html as _html
+    base = company["url"].rstrip("/")
+    root = re.match(r"https?://[^/]+", base).group(0)
+    jobs, seen = [], set()
+    for page in range(1, int(company.get("max_pages", 12)) + 1):
+        url = base if page == 1 else f"{base}/{page}"
+        try:
+            resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+        except requests.RequestException as exc:
+            if page == 1:
+                raise SourceError(f"network error: {exc}") from exc
+            break
+        if resp.status_code != 200:
+            if page == 1:
+                raise SourceError(f"HTTP {resp.status_code}")
+            break
+        found = 0
+        for href, job_id, title, rest in _TB_ITEM.findall(resp.text):
+            if job_id in seen:
+                continue
+            seen.add(job_id)
+            found += 1
+            loc = _TB_LOC.search(rest)
+            clean = lambda s: re.sub(r"\s+", " ", _html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+            jobs.append(Job(source="talentbrew", company=company["name"], job_id=job_id,
+                            title=clean(title), location=clean(loc.group(1)) if loc else "",
+                            url=root + href, description=""))
+        if not found:      # past the last page
+            break
+    if not jobs:
+        raise SourceError("no jobs found on the listing page")
+    return jobs
+
+
 FETCHERS = {
     "greenhouse": fetch_greenhouse,
     "lever": fetch_lever,
     "comeet": fetch_comeet,
+    "talentbrew": fetch_talentbrew,
 }
