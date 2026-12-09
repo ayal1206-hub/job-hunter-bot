@@ -1932,21 +1932,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Kela:57.47D": {
-  "years": 5,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Team8:99.576": {
   "years": 4,
   "employment": "full",
@@ -2137,21 +2122,6 @@
   "other_field": false,
   "remote": false,
   "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
- "greenhouse:Payoneer:8392388": {
-  "years": 3,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
   "no_sponsorship": false,
   "final_year": false,
   "min_study_year": null,
