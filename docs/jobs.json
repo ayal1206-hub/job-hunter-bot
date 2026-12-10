@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:36:57+00:00",
+ "generated_at": "2026-12-10T10:53:17+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8935963",
@@ -376,7 +376,7 @@
    "title": "Cloud Monitoring Engineer (Student Position)",
    "location": "Ramat Gan, Tel Aviv (Remote)",
    "region": "center",
-   "url": "https://www.upwind.io/careers/co/tel-aviv/63.053/cloud-monitoring-engineer-student-position/all",
+   "url": "https://www.upwind.io/careers/co/tel-aviv/63.053/cloud-monitoring-engineer-student-position/all#brxe-rkmjgc",
    "field": "devops",
    "field_label": "DevOps / ענן",
    "level": "student",
@@ -684,7 +684,7 @@
    "title": "NOC Engineer- Student Position",
    "location": "Petah-Tikva, Israel, Petah Tikva",
    "region": "center",
-   "url": "https://www.global-e.com/jobs/bc-84d",
+   "url": "https://www.global-e.com/careers/bc-84d/",
    "field": "support",
    "field_label": "תמיכה / IT",
    "level": "student",
@@ -805,39 +805,6 @@
    ],
    "cv": "tech",
    "first_seen": "2026-12-03",
-   "owner_only": false
-  },
-  {
-   "key": "comeet:DRS RADA:A2.478",
-   "source": "comeet",
-   "origin": "board",
-   "company": "DRS RADA",
-   "title": "Master Data Specialist (ERP)",
-   "location": "Netanya",
-   "region": "center",
-   "url": "https://www.drsrada.com/apply?position=A2.478",
-   "field": "data",
-   "field_label": "דאטה / BI",
-   "level": "possible",
-   "employment": "full",
-   "years": 1,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": false,
-   "score": 1,
-   "tier": "long",
-   "reasons": [
-    "בלי רמה מוגדרת",
-    "שנת ניסיון"
-   ],
-   "cv": "tech",
-   "first_seen": "2026-10-30",
    "owner_only": false
   },
   {
