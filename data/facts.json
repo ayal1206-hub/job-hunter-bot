@@ -1872,21 +1872,6 @@
   "min_study_year": null,
   "v": 12
  },
- "greenhouse:Payoneer:8355124": {
-  "years": 4,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:KPMG Israel:CB.476": {
   "years": 3,
   "employment": "full",
