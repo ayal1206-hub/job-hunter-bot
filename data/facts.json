@@ -2591,5 +2591,20 @@
   "final_year": false,
   "min_study_year": null,
   "v": 12
+ },
+ "comeet:Kela:B6.07B": {
+  "years": null,
+  "employment": "full",
+  "hybrid": true,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
  }
 }
