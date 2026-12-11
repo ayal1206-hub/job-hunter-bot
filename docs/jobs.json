@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:50:10+00:00",
+ "generated_at": "2026-12-11T22:29:18+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8937769",
@@ -204,39 +204,6 @@
    "cv": "general",
    "first_seen": "2026-12-02",
    "owner_only": true
-  },
-  {
-   "key": "greenhouse:Nebius:5016255101",
-   "source": "greenhouse",
-   "origin": "board",
-   "company": "Nebius",
-   "title": "Data Center Technician (Early Talent) - Masmiya",
-   "location": "Israel",
-   "region": "south",
-   "url": "https://careers.nebius.com/?gh_jid=5016255101",
-   "field": "support",
-   "field_label": "תמיכה / IT",
-   "level": "student",
-   "employment": "student",
-   "years": null,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": true,
-   "owner_hide": false,
-   "score": 8,
-   "tier": "hot",
-   "reasons": [
-    "משרת סטודנט",
-    "בדרום"
-   ],
-   "cv": "tech",
-   "first_seen": "2026-12-03",
-   "owner_only": false
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938269",
@@ -1178,7 +1145,7 @@
    "title": "Junior Data Analyst",
    "location": "Netanya",
    "region": "center",
-   "url": "https://www.drsrada.com/apply?position=CA.37A",
+   "url": "https://www.drsrada.com/apply?position=CA.37A&-updates",
    "field": "data",
    "field_label": "דאטה / BI",
    "level": "junior",
