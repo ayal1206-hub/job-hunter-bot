@@ -1244,21 +1244,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Samsung Israel:8D.272": {
-  "years": 3,
-  "employment": "full",
-  "hybrid": false,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Samsung Israel:A3.E6B": {
   "years": null,
   "employment": "full",
@@ -1580,21 +1565,6 @@
   "degree": null,
   "min_gpa": null,
   "years_left": 1,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
- "comeet:CommIT:B3.571": {
-  "years": 3,
-  "employment": "full",
-  "hybrid": true,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
   "other_field": false,
   "remote": false,
   "relocation": false,
@@ -2157,21 +2127,6 @@
   "min_study_year": null,
   "v": 12
  },
- "greenhouse:Nebius:5010079101": {
-  "years": null,
-  "employment": "student",
-  "hybrid": false,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": true,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "greenhouse:Nebius:5015607101": {
   "years": null,
   "employment": "student",
@@ -2457,21 +2412,6 @@
   "min_study_year": null,
   "v": 12
  },
- "talentbrew:Palo Alto Networks:104587720224": {
-  "years": null,
-  "employment": "student",
-  "hybrid": false,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": true,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "greenhouse:AppsFlyer:8984917002": {
   "years": 3,
   "employment": "full",
@@ -2517,7 +2457,52 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Alma Lasers:71.677": {
+ "comeet:Alma Lasers:71.672": {
+  "years": 2,
+  "employment": "full",
+  "hybrid": true,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "greenhouse:Similarweb:8487065": {
+  "years": 5,
+  "employment": "full",
+  "hybrid": true,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "greenhouse:Via:8986373002": {
+  "years": 5,
+  "employment": "full",
+  "hybrid": true,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:CommIT:5A.67A": {
   "years": null,
   "employment": "full",
   "hybrid": true,
@@ -2532,8 +2517,23 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Alma Lasers:71.672": {
-  "years": 2,
+ "comeet:CommIT:5A.67A-03.608": {
+  "years": null,
+  "employment": "full",
+  "hybrid": true,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:Deloitte Israel:0A.679": {
+  "years": 3,
   "employment": "full",
   "hybrid": true,
   "degree": null,
