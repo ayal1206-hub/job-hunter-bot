@@ -1259,21 +1259,6 @@
   "min_study_year": null,
   "v": 12
  },
- "greenhouse:Wiz:4726018006": {
-  "years": 2,
-  "employment": "full",
-  "hybrid": false,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": true,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:AllCloud:7A.474": {
   "years": 3,
   "employment": "full",
@@ -2153,21 +2138,6 @@
   "remote": false,
   "relocation": true,
   "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
- "greenhouse:MongoDB:8209134": {
-  "years": null,
-  "employment": "student",
-  "hybrid": true,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": true,
   "final_year": false,
   "min_study_year": null,
   "v": 12
