@@ -1348,21 +1348,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:KPMG Israel:B6.477": {
-  "years": null,
-  "employment": "full",
-  "hybrid": false,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Samsung Israel:AE.47A": {
   "years": null,
   "employment": "student",
@@ -2543,6 +2528,36 @@
   "remote": false,
   "relocation": false,
   "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "greenhouse:Cato Networks:4727401101": {
+  "years": null,
+  "employment": "full",
+  "hybrid": false,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "greenhouse:Wiz:4717435006": {
+  "years": 6,
+  "employment": "full",
+  "hybrid": false,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": true,
   "final_year": false,
   "min_study_year": null,
   "v": 12
