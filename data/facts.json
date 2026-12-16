@@ -2561,5 +2561,20 @@
   "final_year": false,
   "min_study_year": null,
   "v": 12
+ },
+ "comeet:DRS RADA:ED.672": {
+  "years": 3,
+  "employment": "full",
+  "hybrid": false,
+  "degree": "bsc_done",
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
  }
 }

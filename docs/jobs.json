@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:59:30+00:00",
+ "generated_at": "2026-12-16T16:21:02+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943813",
@@ -379,14 +379,14 @@
    "owner_only": true
   },
   {
-   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8940600",
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8945619",
    "source": "alljob",
    "origin": "email",
    "company": "אורטל משאבי אנוש (קרית גת)",
    "title": "מחפש /ת תפקיד ניהולי עם אחריות ואתגר? דרוש /ה ראש /ת צוות מחסן ממוחשב לחברה מובילה! שכר גבוה!",
    "location": "קרית מלאכי, קרית גת, אשקלון, שדרות ובאר שבע",
    "region": "south",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8940600",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8945619",
    "field": "office",
    "field_label": "משרדי",
    "level": "student",
@@ -1161,6 +1161,40 @@
    "owner_only": true
   },
   {
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8945359",
+   "source": "alljob",
+   "origin": "email",
+   "company": "AllJobs",
+   "title": "מאבטחים ומאבטחות חמושים",
+   "location": "באר שבע",
+   "region": "south",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8945359",
+   "field": "security",
+   "field_label": "אבטחה",
+   "level": "possible",
+   "employment": "full",
+   "years": null,
+   "hybrid": false,
+   "degree": null,
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": 4,
+   "tier": "good",
+   "reasons": [
+    "בלי רמה מוגדרת",
+    "בדרום",
+    "תחום שבחרת"
+   ],
+   "cv": "general",
+   "first_seen": "2026-12-16",
+   "owner_only": true
+  },
+  {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8933101",
    "source": "alljob",
    "origin": "email",
@@ -1338,7 +1372,7 @@
    "title": "NOC Engineer- Student Position",
    "location": "Petah-Tikva, Israel, Petah Tikva",
    "region": "center",
-   "url": "https://www.global-e.com/careers/bc-84d/",
+   "url": "https://www.global-e.com/jobs/bc-84d",
    "field": "support",
    "field_label": "תמיכה / IT",
    "level": "student",
