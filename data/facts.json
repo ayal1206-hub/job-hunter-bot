@@ -1528,21 +1528,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Upwind:93.57F": {
-  "years": null,
-  "employment": "student",
-  "hybrid": false,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": 1,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Dream:E4.57F": {
   "years": 3,
   "employment": "full",
@@ -2543,6 +2528,36 @@
   "remote": false,
   "relocation": false,
   "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:KPMG Israel:11.77E": {
+  "years": null,
+  "employment": "full",
+  "hybrid": false,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "talentbrew:Palo Alto Networks:104722166832": {
+  "years": 2,
+  "employment": "full",
+  "hybrid": false,
+  "degree": "bsc_done",
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": true,
+  "no_sponsorship": true,
   "final_year": false,
   "min_study_year": null,
   "v": 12
