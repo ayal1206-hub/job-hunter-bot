@@ -2007,21 +2007,6 @@
   "min_study_year": null,
   "v": 12
  },
- "greenhouse:Nebius:4784189101": {
-  "years": null,
-  "employment": "full",
-  "hybrid": false,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "greenhouse:Nebius:5047441101": {
   "years": 3,
   "employment": "full",
@@ -2078,21 +2063,6 @@
   "remote": false,
   "relocation": false,
   "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
- "greenhouse:Nebius:5015607101": {
-  "years": null,
-  "employment": "student",
-  "hybrid": false,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": true,
   "final_year": false,
   "min_study_year": null,
   "v": 12
