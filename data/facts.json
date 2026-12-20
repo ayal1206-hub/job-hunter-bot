@@ -1528,21 +1528,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Claroty:D5.076": {
-  "years": 6,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:DRS RADA:08.579": {
   "years": 3,
   "employment": "full",
@@ -2052,21 +2037,6 @@
   "min_study_year": null,
   "v": 12
  },
- "greenhouse:Riskified:8966741002": {
-  "years": 5,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": true,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "greenhouse:Cato Networks:5059624101": {
   "years": 3,
   "employment": "full",
@@ -2267,21 +2237,6 @@
   "employment": "full",
   "hybrid": true,
   "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
- "comeet:Claroty:3C.374": {
-  "years": 6,
-  "employment": "full",
-  "hybrid": true,
-  "degree": "bsc_done",
   "min_gpa": null,
   "years_left": null,
   "other_field": false,
@@ -2528,6 +2483,21 @@
   "remote": false,
   "relocation": false,
   "no_sponsorship": true,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:Upwind:93.57F": {
+  "years": null,
+  "employment": "student",
+  "hybrid": false,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": 1,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
   "final_year": false,
   "min_study_year": null,
   "v": 12
