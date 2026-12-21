@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:50:37+00:00",
+ "generated_at": "2026-12-21T15:22:38+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943813",
@@ -1096,6 +1096,41 @@
    "owner_only": true
   },
   {
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950772",
+   "source": "alljob",
+   "origin": "email",
+   "company": "מגשימים",
+   "title": "דרושים מדריכים.ות לתכנית קדם מגשימים באזור מרכז-דרום",
+   "location": "מספר אזורים",
+   "region": "any",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950772",
+   "field": "office",
+   "field_label": "משרדי",
+   "level": "possible",
+   "employment": "part",
+   "years": null,
+   "hybrid": true,
+   "degree": null,
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": 4,
+   "tier": "good",
+   "reasons": [
+    "בלי רמה מוגדרת",
+    "משרה חלקית",
+    "היברידי / מהבית",
+    "תחום שבחרת"
+   ],
+   "cv": "general",
+   "first_seen": "2026-12-21",
+   "owner_only": true
+  },
+  {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8945359",
    "source": "alljob",
    "origin": "email",
@@ -1990,39 +2025,6 @@
    "owner_only": false
   },
   {
-   "key": "comeet:Upwind:99.67D",
-   "source": "comeet",
-   "origin": "board",
-   "company": "Upwind",
-   "title": "Corporate Security Engineer",
-   "location": "Ramat Gan, Tel Aviv",
-   "region": "center",
-   "url": "https://www.upwind.io/careers/corporate-security-engineer-99-67d",
-   "field": "cyber",
-   "field_label": "סייבר",
-   "level": "possible",
-   "employment": "full",
-   "years": 2,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": false,
-   "score": -3,
-   "tier": "long",
-   "reasons": [
-    "בלי רמה מוגדרת",
-    "דורש 2+ שנות ניסיון"
-   ],
-   "cv": "tech",
-   "first_seen": "2026-12-20",
-   "owner_only": false
-  },
-  {
    "key": "comeet:CommIT:22.774",
    "source": "comeet",
    "origin": "board",
@@ -2478,7 +2480,59 @@
   ]
  ],
  "learned": {
-  "rules": [],
-  "feedback": []
+  "rules": [
+   {
+    "reason": "company",
+    "attr": "company",
+    "value": "מרכז הלמידה-10'- Merkaz10 המכון הארצי להוראה פרטית",
+    "count": 1,
+    "active": true
+   },
+   {
+    "reason": "field",
+    "attr": "field",
+    "value": "tech",
+    "count": 2,
+    "active": true
+   }
+  ],
+  "feedback": [
+   {
+    "field": "tech",
+    "company": "מרכז הלמידה-10'- Merkaz10 המכון הארצי להוראה פרטית",
+    "region": "south",
+    "employment": "student",
+    "level": "student",
+    "title": "מורה /מהנדס /ת להוראה פרטנית ב\"מתמטיקה בדידה /מבוא למדעי המחשב /פייתון\". לסטודנטית באחווה.",
+    "reason": "field",
+    "date": "2026-12-21",
+    "via": "telegram",
+    "id": "ac0b8c0059d0"
+   },
+   {
+    "field": "tech",
+    "company": "מרכז הלמידה-10'- Merkaz10 המכון הארצי להוראה פרטית",
+    "region": "south",
+    "employment": "student",
+    "level": "student",
+    "title": "מורה /מהנדס /ת להוראה פרטנית ב\"מתמטיקה בדידה /מבוא למדעי המחשב /פייתון\". לסטודנטית באחווה.",
+    "reason": "field",
+    "date": "2026-12-21",
+    "via": "telegram",
+    "id": "ac0b8c0059d0"
+   },
+   {
+    "field": "tech",
+    "company": "מרכז הלמידה-10'- Merkaz10 המכון הארצי להוראה פרטית",
+    "region": "south",
+    "employment": "student",
+    "level": "student",
+    "title": "מורה /מהנדס /ת להוראה פרטנית ב\"מתמטיקה בדידה /מבוא למדעי המחשב /פייתון\". לסטודנטית באחווה.",
+    "reason": "company",
+    "date": "2026-12-21",
+    "via": "telegram",
+    "id": "ac0b8c0059d0"
+   }
+  ]
  }
 }
