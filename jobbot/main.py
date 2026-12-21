@@ -119,7 +119,7 @@ def build(cfg: dict, today: str) -> tuple[list[dict], list[str], int]:
     live = {j.key for j in jobs}
     _save_json(FACTS_PATH, {k: v for k, v in facts_cache.items() if k in live})
     previous = _load_json(JOBS_PATH, {"jobs": []})["jobs"]
-    entries = merge(previous, fresh, today)
+    entries = merge(previous, fresh, today, cfg)
     # A closed position's link redirects to the general careers page: drop it, so every link
     # opens the job itself.
     try:

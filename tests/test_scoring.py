@@ -350,3 +350,17 @@ def test_no_sponsorship_phrasings():
               "Must be currently enrolled in a U.S. university", "U.S. citizenship required"]:
         assert r.search(t), t
     assert not r.search("Summer 2027 internship, open to students worldwide; visa support available")
+
+
+def test_kept_email_jobs_are_rechecked_against_todays_rules():
+    import yaml
+    from pathlib import Path
+    from jobbot.pipeline import merge
+    cfg = yaml.safe_load((Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8"))
+    base = {"origin": "email", "company": "X", "location": "באר שבע", "score": 5, "first_seen": "2026-12-15"}
+    prev = [{**base, "key": "e1", "title": "סטודנט QA", "field": "qa", "years": None},
+            {**base, "key": "e2", "title": "Senior QA Engineer", "field": "qa", "years": None},   # seniority
+            {**base, "key": "e3", "title": "QA Engineer", "field": "qa", "years": 4},             # 4+ years
+            {**base, "key": "e4", "title": "נציג מכירות", "field": "other", "years": None},        # not a chosen field
+            {**base, "key": "e5", "title": "סטודנט QA ישן", "field": "qa", "first_seen": "2026-11-01"}]  # expired
+    assert [e["key"] for e in merge(prev, [], "2026-12-21", cfg)] == ["e1"]

@@ -143,8 +143,20 @@ def dedupe(entries: list[dict]) -> list[dict]:
     return out
 
 
-def merge(previous: list[dict], fresh: list[dict], today: str) -> list[dict]:
-    """Keep first_seen dates; drop board jobs that closed; keep email jobs for a while."""
+def still_relevant(e: dict, cfg: dict) -> bool:
+    """Re-check a job kept from an earlier run against today's rules (rules change, and email
+    jobs aren't re-read from their emails)."""
+    title = (e.get("title") or "").lower()
+    if _any(title, cfg["exclude_keywords"]):
+        return False
+    if e.get("field") == "other" and not cfg.get("email_alerts", {}).get("keep_other_fields", False):
+        return False
+    return not drop_reason(facts_from_dict(e), cfg)
+
+
+def merge(previous: list[dict], fresh: list[dict], today: str, cfg: dict | None = None) -> list[dict]:
+    """Keep first_seen dates; drop board jobs that closed (no longer listed); keep email jobs
+    for a while, as long as they still pass today's rules."""
     first_seen = {e["key"]: e["first_seen"] for e in previous}
     by_key = {}
     for e in fresh:
@@ -152,7 +164,8 @@ def merge(previous: list[dict], fresh: list[dict], today: str) -> list[dict]:
         by_key[e["key"]] = e
     cutoff = (date.fromisoformat(today) - timedelta(days=EMAIL_JOB_TTL_DAYS)).isoformat()
     for e in previous:
-        if e["origin"] == "email" and e["key"] not in by_key and e["first_seen"] >= cutoff:
+        if e["origin"] == "email" and e["key"] not in by_key and e["first_seen"] >= cutoff \
+                and (cfg is None or still_relevant(e, cfg)):
             by_key[e["key"]] = e
     return sorted(dedupe(list(by_key.values())), key=lambda e: (e["score"], e["first_seen"]), reverse=True)
 
