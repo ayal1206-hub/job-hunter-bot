@@ -179,13 +179,14 @@ let showLearned = false;
 let rules = [];
 
 function learn() {
-  const counts = new Map();
+  const seen = new Map();   // rule id -> distinct jobs (tapping twice on one job is one mark)
   for (const f of [...serverFeedback, ...feedback]) {
     const r = REASONS[f.reason]; if (!r || !r.attr || !f[r.attr]) continue;
     const id = `${f.reason}|${r.attr}|${f[r.attr]}`;
-    counts.set(id, (counts.get(id) || 0) + 1);
+    if (!seen.has(id)) seen.set(id, new Set());
+    seen.get(id).add(f.id || f.k || f.title || Math.random());
   }
-  rules = [...counts].map(([id, count]) => {
+  rules = [...seen].map(([id, jobs]) => [id, jobs.size]).map(([id, count]) => {
     const [reason, attr, value] = id.split("|");
     let need = REASONS[reason].need;
     if (attr === "region" && value === "south") need = Math.max(need, 3);   // home region: slower to hide
@@ -238,7 +239,7 @@ function forget(r) {
 
 function record(j, reason) {
   const before = new Set(rules.filter(r => r.active).map(r => r.id));
-  feedback.push({ reason, field: j.field, company: (j.company || "").slice(0, 40), region: j.region,
+  feedback.push({ reason, k: (j.key || "").slice(-24), field: j.field, company: (j.company || "").slice(0, 40), region: j.region,
                   employment: j.employment, level: j.level, d: new Date().toISOString().slice(0, 10) });
   saveFeedback(); learn();
   return rules.find(r => r.active && !before.has(r.id));

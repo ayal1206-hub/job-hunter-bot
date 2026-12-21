@@ -6,7 +6,7 @@ def fb(reason, **job):
 
 
 def test_repeated_reasons_become_rules():
-    items = [fb("far", region="north"), fb("far", region="north"), fb("field", field="data"),
+    items = [fb("far", region="north", id="a"), fb("far", region="north", id="b"), fb("field", field="data"),
              fb("company", company="Acme"), fb("other", field="qa")]
     rules = {(r["attr"], r["value"]): r for r in learning.learn(items)}
     assert rules[("region", "north")]["active"]            # twice "too far" -> hide the north
@@ -16,13 +16,14 @@ def test_repeated_reasons_become_rules():
 
 
 def test_home_region_needs_more_marks():
-    rules = learning.learn([fb("far", region="south")] * 2)
-    assert not rules[0]["active"]
-    assert learning.learn([fb("far", region="south")] * 3)[0]["active"]
+    south = [fb("far", region="south", id=str(i)) for i in range(3)]
+    assert not learning.learn(south[:2])[0]["active"]
+    assert learning.learn(south)[0]["active"]
 
 
 def test_blocked_and_penalty():
-    rules = learning.learn([fb("far", region="north")] * 2 + [fb("field", field="data")])
+    rules = learning.learn([fb("far", region="north", id="a"), fb("far", region="north", id="b"),
+                            fb("field", field="data")])
     assert learning.blocked_by({"region": "north"}, rules)["reason"] == "far"
     assert learning.blocked_by({"region": "center", "field": "data"}, rules) is None
     assert learning.penalty({"region": "center", "field": "data"}, rules) == learning.PENALTY
@@ -61,3 +62,10 @@ def test_webhook_set_means_no_polling(monkeypatch):
         status_code = 409
     monkeypatch.setattr(learning.requests, "get", lambda *a, **k: R())
     assert learning.collect_telegram_feedback("T", "42", {}, {"offset": 0, "items": []}, "d") == 0
+
+
+def test_two_taps_on_one_job_are_one_mark():
+    items = [fb("field", field="tech", id="j1"), fb("field", field="tech", id="j1")]
+    rule = learning.learn(items)[0]
+    assert rule["count"] == 1 and not rule["active"]
+    assert learning.learn(items + [fb("field", field="tech", id="j2")])[0]["active"]

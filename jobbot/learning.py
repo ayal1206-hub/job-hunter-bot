@@ -46,12 +46,14 @@ def snapshot(e: dict) -> dict:
 
 def learn(feedback: list[dict]) -> list[dict]:
     """Rules from feedback items {reason, field, company, region, employment, level}."""
-    counts: dict[tuple[str, str, str], int] = {}
+    # Each job counts once per reason: tapping twice on the same job is one mark.
+    jobs: dict[tuple[str, str, str], set] = {}
     for item in feedback:
         attr, _ = REASONS.get(item.get("reason"), (None, 0))
         if attr and item.get(attr):
             k = (item["reason"], attr, item[attr])
-            counts[k] = counts.get(k, 0) + 1
+            jobs.setdefault(k, set()).add(item.get("id") or item.get("title") or id(item))
+    counts = {k: len(v) for k, v in jobs.items()}
     rules = []
     for (reason, attr, value), n in sorted(counts.items()):
         need = REASONS[reason][1]
@@ -135,6 +137,8 @@ def collect_telegram_feedback(token: str, chat_id: str, alerts: dict, data: dict
         job = alerts.get(jid)
         if reason not in REASONS or not job:
             continue
+        if any(i.get("id") == jid and i.get("reason") == reason for i in data["items"]):
+            continue   # same tap again
         data["items"].append({**{k: job.get(k) for k in ("field", "company", "region", "employment", "level", "title")},
                               "reason": reason, "date": today, "via": "telegram", "id": jid})
         new += 1
