@@ -18,7 +18,7 @@ from pathlib import Path
 
 import yaml
 
-from . import learning
+from . import learning, links
 from .email_alerts import fetch_alert_emails, mark_as_read
 from .pipeline import alert_reason, board_entries, email_entries, merge, signature, state
 from .scoring import tier_emoji
@@ -116,7 +116,15 @@ def build(cfg: dict, today: str) -> tuple[list[dict], list[str], int]:
     live = {j.key for j in jobs}
     _save_json(FACTS_PATH, {k: v for k, v in facts_cache.items() if k in live})
     previous = _load_json(JOBS_PATH, {"jobs": []})["jobs"]
-    return merge(previous, fresh, today), failures, len(jobs)
+    entries = merge(previous, fresh, today)
+    # A closed position's link redirects to the general careers page: drop it, so every link
+    # opens the job itself.
+    try:
+        entries, closed = links.drop_closed(entries)
+        print(f"Links: {len(closed)} closed job(s) dropped" + "".join(f"\n  - {e['company']}: {e['title']}" for e in closed))
+    except Exception as exc:   # never break the run
+        print(f"Links: check failed ({type(exc).__name__}: {exc})")
+    return entries, failures, len(jobs)
 
 
 def run(cfg: dict) -> int:
