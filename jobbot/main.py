@@ -23,7 +23,7 @@ from .email_alerts import fetch_alert_emails, mark_as_read
 from .pipeline import alert_reason, board_entries, email_entries, merge, signature, state
 from .scoring import tier_emoji
 from .sources import FETCHERS, SourceError
-from .telegram import Telegram, format_hot
+from .telegram import Telegram, format_hot, mark_closed
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT / "config.yaml"
@@ -109,6 +109,9 @@ def mark_emails_read(cfg: dict) -> None:
         print(f"Email alerts: could not mark as read ({type(exc).__name__}: {exc})")
 
 
+CLOSED: list[dict] = []   # jobs whose link stopped leading to the job in this run
+
+
 def build(cfg: dict, today: str) -> tuple[list[dict], list[str], int]:
     jobs, failures = fetch_all(cfg)
     facts_cache = _load_json(FACTS_PATH, {})
@@ -121,6 +124,7 @@ def build(cfg: dict, today: str) -> tuple[list[dict], list[str], int]:
     # opens the job itself.
     try:
         entries, closed = links.drop_closed(entries)
+        CLOSED[:] = closed
         print(f"Links: {len(closed)} closed job(s) dropped" + "".join(f"\n  - {e['company']}: {e['title']}" for e in closed))
     except Exception as exc:   # never break the run
         print(f"Links: check failed ({type(exc).__name__}: {exc})")
@@ -141,6 +145,21 @@ def run(cfg: dict) -> int:
             print(f"Feedback: {n} new 'not relevant' mark(s) from Telegram")
         except Exception as exc:   # never break the run
             print(f"Feedback: could not read Telegram ({type(exc).__name__}: {exc})")
+    # Alerts for positions that have since closed: say so on the message itself. A job is
+    # closed when its link now lands on a general page (CLOSED), or it left the list and its
+    # link no longer opens it.
+    if telegram.enabled:
+        in_pool = {learning.job_id(e["key"]) for e in entries}
+        closed_ids = {learning.job_id(e["key"]) for e in CLOSED}
+        for jid, a in alerted.items():
+            if not a.get("msg") or a.get("closed"):
+                continue
+            if jid not in closed_ids and (jid in in_pool or not a.get("url") or links.check(a["url"]) is not False):
+                continue
+            try:
+                a["closed"] = mark_closed(telegram.token, telegram.chat_id, a["msg"]) and today
+            except Exception as exc:
+                print(f"Links: could not mark alert as closed ({type(exc).__name__})")
     learning.save_feedback(feedback)
     learning.save_alerts(alerted)   # both files always exist, for the commit step
     rules = learning.learn(feedback["items"])
@@ -154,8 +173,8 @@ def run(cfg: dict) -> int:
     hot = [e for e in entries if alert_reason(e) and e["key"] not in seen and "sig:" + signature(e) not in seen
            and not learning.blocked_by(e, rules)] if cfg.get("python_alerts", True) else []
     for e in hot:
-        telegram.send(format_hot(e, cfg.get("app_url")), reply_markup=learning.reason_keyboard(e["key"]))
-        alerted[learning.job_id(e["key"])] = {**learning.snapshot(e), "date": today}
+        msg_id = telegram.send(format_hot(e, cfg.get("app_url")), reply_markup=learning.reason_keyboard(e["key"]))
+        alerted[learning.job_id(e["key"])] = {**learning.snapshot(e), "date": today, "msg": msg_id}
         learning.save_alerts(alerted)
         seen[e["key"]] = seen["sig:" + signature(e)] = today
         save_seen(seen)  # save after each send so a crash never re-sends

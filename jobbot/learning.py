@@ -40,7 +40,8 @@ def job_id(key: str) -> str:
 def snapshot(e: dict) -> dict:
     """What feedback needs to remember about a job."""
     return {"field": e.get("field"), "company": e.get("company"), "region": e.get("region"),
-            "employment": e.get("employment"), "level": e.get("level"), "title": e.get("title")}
+            "employment": e.get("employment"), "level": e.get("level"), "title": e.get("title"),
+            "url": e.get("url")}
 
 
 def learn(feedback: list[dict]) -> list[dict]:

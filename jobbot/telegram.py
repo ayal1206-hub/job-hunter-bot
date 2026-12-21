@@ -14,6 +14,15 @@ def _alert_reason(entry: dict) -> str | None:
     return alert_reason(entry)
 
 
+def mark_closed(token: str, chat_id: str, message_id: int) -> bool:
+    """Replace an alert's buttons with a note that the position has closed."""
+    resp = requests.post(f"https://api.telegram.org/bot{token}/editMessageReplyMarkup", json={
+        "chat_id": chat_id, "message_id": message_id,
+        "reply_markup": {"inline_keyboard": [[{"text": "⛔ המשרה נסגרה, הקישור כבר לא מוביל אליה",
+                                               "callback_data": "nr|noop"}]]}}, timeout=20)
+    return resp.ok
+
+
 def format_hot(entry: dict, app_url: str | None = None) -> str:
     """Immediate alert for a 🔥 job."""
     where = entry["location"] or {"south": "דרום", "center": "מרכז", "north": "צפון"}.get(entry["region"], "")
@@ -39,11 +48,11 @@ class Telegram:
     def enabled(self) -> bool:
         return bool(self.token and self.chat_id)
 
-    def send(self, text: str, reply_markup: dict | None = None) -> None:
+    def send(self, text: str, reply_markup: dict | None = None) -> int | None:
         if not self.enabled:
             print("--- (dry run, Telegram not configured) ---")
             print(text)
-            return
+            return None
         payload = {"chat_id": self.chat_id, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True}
         if reply_markup:
             payload["reply_markup"] = reply_markup
@@ -53,4 +62,5 @@ class Telegram:
             time.sleep(retry)
             return self.send(text, reply_markup)
         resp.raise_for_status()
+        return (resp.json().get("result") or {}).get("message_id")
         time.sleep(1)  # stay well under Telegram's rate limits

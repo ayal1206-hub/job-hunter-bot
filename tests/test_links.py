@@ -24,3 +24,16 @@ def test_drop_closed_keeps_unknown_and_email_jobs(monkeypatch):
                {"key": "k4", "origin": "email", "url": "https://a/4"}]
     kept, closed = links.drop_closed(entries)
     assert [e["key"] for e in kept] == ["k1", "k3", "k4"] and [e["key"] for e in closed] == ["k2"]
+
+
+def test_alert_buttons_say_the_job_closed(monkeypatch):
+    from jobbot import telegram
+    sent = []
+
+    class R:
+        ok = True
+    monkeypatch.setattr(telegram.requests, "post", lambda url, json, timeout: sent.append((url, json)) or R())
+    assert telegram.mark_closed("T", "42", 7)
+    url, body = sent[0]
+    assert url.endswith("/editMessageReplyMarkup") and body["message_id"] == 7
+    assert "נסגרה" in body["reply_markup"]["inline_keyboard"][0][0]["text"]
