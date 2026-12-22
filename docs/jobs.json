@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:52:51+00:00",
+ "generated_at": "2026-12-22T03:35:20+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943813",
@@ -1165,40 +1165,6 @@
    "owner_only": true
   },
   {
-   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8933101",
-   "source": "alljob",
-   "origin": "email",
-   "company": "AllJobs",
-   "title": "שומרים/ות ללא נשק",
-   "location": "אופקים",
-   "region": "south",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8933101",
-   "field": "security",
-   "field_label": "אבטחה",
-   "level": "possible",
-   "employment": "full",
-   "years": null,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": false,
-   "score": 4,
-   "tier": "good",
-   "reasons": [
-    "בלי רמה מוגדרת",
-    "בדרום",
-    "תחום שבחרת"
-   ],
-   "cv": "general",
-   "first_seen": "2026-12-07",
-   "owner_only": true
-  },
-  {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950182",
    "source": "alljob",
    "origin": "email",
@@ -1626,6 +1592,40 @@
    ],
    "cv": "tech",
    "first_seen": "2026-12-11",
+   "owner_only": false
+  },
+  {
+   "key": "comeet:Upwind:1F.574",
+   "source": "comeet",
+   "origin": "board",
+   "company": "Upwind",
+   "title": "Junior Software Engineer, Platforms",
+   "location": "Ramat Gan, Tel Aviv",
+   "region": "center",
+   "url": "https://www.upwind.io/careers/junior-software-engineer-platforms-1f-574",
+   "field": "dev",
+   "field_label": "פיתוח",
+   "level": "junior",
+   "employment": "full",
+   "years": 1,
+   "hybrid": false,
+   "degree": "bsc_done",
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": 0,
+   "tier": "long",
+   "reasons": [
+    "ג'וניור",
+    "שנת ניסיון",
+    "דורש תואר גמור"
+   ],
+   "cv": "tech",
+   "first_seen": "2026-12-22",
    "owner_only": false
   },
   {
