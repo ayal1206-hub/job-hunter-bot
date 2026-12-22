@@ -1169,21 +1169,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Samsung Israel:A3.E6B": {
-  "years": null,
-  "employment": "full",
-  "hybrid": false,
-  "degree": "msc",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:AllCloud:7A.474": {
   "years": 3,
   "employment": "full",
@@ -2157,21 +2142,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Kela:B6.07B": {
-  "years": null,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "greenhouse:AppsFlyer:8957960002": {
   "years": 3,
   "employment": "full",
@@ -2352,21 +2322,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Exodigo:E0.77B": {
-  "years": 5,
-  "employment": "full",
-  "hybrid": false,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:KPMG Israel:11.77E": {
   "years": null,
   "employment": "full",
@@ -2412,21 +2367,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Claroty:2E.57C": {
-  "years": 4,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:CommIT:22.774": {
   "years": 2,
   "employment": "full",
@@ -2438,21 +2378,6 @@
   "remote": false,
   "relocation": false,
   "no_sponsorship": true,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
- "comeet:Upwind:93.57F": {
-  "years": null,
-  "employment": "student",
-  "hybrid": false,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": 1,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
   "final_year": false,
   "min_study_year": null,
   "v": 12
@@ -2507,6 +2432,21 @@
   "employment": "full",
   "hybrid": false,
   "degree": "bsc_done",
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:Team8:B2.777": {
+  "years": 3,
+  "employment": "full",
+  "hybrid": false,
+  "degree": null,
   "min_gpa": null,
   "years_left": null,
   "other_field": false,
