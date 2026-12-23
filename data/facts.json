@@ -734,21 +734,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Fetcherr:B5.079": {
-  "years": 5,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:CommIT:DE.27A": {
   "years": 2,
   "employment": "full",
@@ -1632,21 +1617,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Fetcherr:6D.473-9D.50A": {
-  "years": 4,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Fetcherr:4F.57D": {
   "years": 4,
   "employment": "full",
@@ -2467,6 +2437,21 @@
   "other_field": false,
   "remote": false,
   "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:Claroty:2E.57C": {
+  "years": 4,
+  "employment": "full",
+  "hybrid": true,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": true,
   "no_sponsorship": false,
   "final_year": false,
   "min_study_year": null,
