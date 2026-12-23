@@ -164,21 +164,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Deloitte Israel:75.475": {
-  "years": 5,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "greenhouse:Cato Networks:4853323101": {
   "years": 4,
   "employment": "full",
@@ -284,21 +269,6 @@
   "min_study_year": null,
   "v": 12
  },
- "greenhouse:Riskified:8653104002": {
-  "years": 2,
-  "employment": "full",
-  "hybrid": true,
-  "degree": "msc",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": true,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "greenhouse:Riskified:8805509002": {
   "years": 5,
   "employment": "full",
@@ -319,21 +289,6 @@
   "employment": "full",
   "hybrid": false,
   "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
- "greenhouse:AppsFlyer:8695882002": {
-  "years": 3,
-  "employment": "full",
-  "hybrid": false,
-  "degree": null,
   "min_gpa": null,
   "years_left": null,
   "other_field": false,
@@ -2322,21 +2277,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:KPMG Israel:11.77E": {
-  "years": null,
-  "employment": "full",
-  "hybrid": false,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Kela:53.764": {
   "years": null,
   "employment": "full",
@@ -2457,21 +2397,6 @@
   "min_study_year": null,
   "v": 12
  },
- "greenhouse:Nebius:5085810101": {
-  "years": 3,
-  "employment": "full",
-  "hybrid": false,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Claroty:F1.771": {
   "years": 5,
   "employment": "full",
@@ -2522,6 +2447,21 @@
   "employment": "full",
   "hybrid": false,
   "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:KPMG Israel:86.77F": {
+  "years": 2,
+  "employment": "full",
+  "hybrid": false,
+  "degree": "bsc_done",
   "min_gpa": null,
   "years_left": null,
   "other_field": false,
