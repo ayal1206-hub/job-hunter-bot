@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T19:22:14+00:00",
+ "generated_at": "2026-12-23T23:52:56+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943813",
@@ -1268,14 +1268,14 @@
    "owner_only": true
   },
   {
-   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8951793",
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8953691",
    "source": "alljob",
    "origin": "email",
    "company": "מש\"א / הדרכה / השמה / בתי תוכנ",
    "title": "9,500 ש\"ח לפקיד /ת שירות ובק אופיס בחברה מובילה!",
    "location": "מספר אזורים",
    "region": "any",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8951793",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8953691",
    "field": "office",
    "field_label": "משרדי",
    "level": "possible",
@@ -1499,38 +1499,6 @@
    "cv": "tech",
    "first_seen": "2026-12-21",
    "owner_only": true
-  },
-  {
-   "key": "greenhouse:Cato Networks:4727401101",
-   "source": "greenhouse",
-   "origin": "board",
-   "company": "Cato Networks",
-   "title": "Tier 3 Product Support Engineer",
-   "location": "Tel Aviv District, Israel",
-   "region": "center",
-   "url": "https://www.catonetworks.com/careers/careers-post/4727401101?gh_jid=4727401101",
-   "field": "support",
-   "field_label": "תמיכה / IT",
-   "level": "possible",
-   "employment": "full",
-   "years": null,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": false,
-   "score": 1,
-   "tier": "long",
-   "reasons": [
-    "בלי רמה מוגדרת"
-   ],
-   "cv": "tech",
-   "first_seen": "2026-12-16",
-   "owner_only": false
   },
   {
    "key": "comeet:CommIT:5A.67A",
