@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:42:56+00:00",
+ "generated_at": "2026-12-24T23:49:28+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943813",
@@ -1408,14 +1408,14 @@
    "owner_only": true
   },
   {
-   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8953691",
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8951793",
    "source": "alljob",
    "origin": "email",
    "company": "מש\"א / הדרכה / השמה / בתי תוכנ",
    "title": "9,500 ש\"ח לפקיד /ת שירות ובק אופיס בחברה מובילה!",
    "location": "מספר אזורים",
    "region": "any",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8953691",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8951793",
    "field": "office",
    "field_label": "משרדי",
    "level": "possible",
@@ -2008,7 +2008,7 @@
    "title": "DevOps Engineer",
    "location": "Tel Aviv, Tel-Aviv",
    "region": "center",
-   "url": "https://careers.deloitte.co.il/position/52-770-en/?source=Indeed",
+   "url": "https://careers.deloitte.co.il/position/52-770-en/?hsa_ver=3&utm_id=120255862252610672&-associate_high-tech_ad-4&-assurance_06.12.26&hsa_grp=120255862252620672&hsa_net=facebook&hsa_acc=740785901680741&hsa_ad=120255863174770672&hsa_cam=120255862252610672&hsa_src=ig&fbclid=PAZnRzaAWabl9leHRuA2FlbQEwAHBkb2YCZmRpZBZRS4EL9oRYkQo6N3VZM89GFeqkkIZcYWRpZAGrPBwcOJMQc3J0YwZhcHBfaWQPMTI0MDI0NTc0Mjg3NDE0AAGnjOdL2KuINIwj-2arK_b9yXUbnExLa1Q-A7wqUR6FBFh0WN-TY8dFizKUz7E_aem_CWYeh60we1MpHz9hCabllQ",
    "field": "devops",
    "field_label": "DevOps / ענן",
    "level": "possible",
