@@ -187,5 +187,19 @@
   "why": "המשרה מיועדת להדרכה טכנולוגית ולא לפיתוח או תפקיד סטודנט טכני, ולכן אינה מתאימה לפרופיל שלו.",
   "model": "gemini-flash-lite-latest",
   "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8911424": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה היא בתחום האבטחה הפיזית ואינה קשורה לתחום מדעי המחשב או פיתוח תוכנה.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8908447": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "משרת אבטחה כללית שאינה בתחום הטכנולוגי ואינה תואמת את היעדים המקצועיים שלו.",
+  "model": "gemini-flash-latest",
+  "v": 2
  }
 }

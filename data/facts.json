@@ -2471,5 +2471,50 @@
   "final_year": false,
   "min_study_year": null,
   "v": 12
+ },
+ "greenhouse:Payoneer:8508793": {
+  "years": 5,
+  "employment": "full",
+  "hybrid": true,
+  "degree": "bsc_done",
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": true,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:KPMG Israel:D6.770": {
+  "years": 3,
+  "employment": "full",
+  "hybrid": false,
+  "degree": "bsc_done",
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "talentbrew:Palo Alto Networks:105016746144": {
+  "years": 10,
+  "employment": "full",
+  "hybrid": false,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": true,
+  "no_sponsorship": true,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
  }
 }
