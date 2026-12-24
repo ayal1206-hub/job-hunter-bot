@@ -105,6 +105,26 @@ drop:
 owner:
   graduation: "2028-07"
 
+# LLM second opinion (jobbot/ai_review.py). Only alert candidates and new top-tier jobs are
+# sent to Gemini, at most max_per_run per run; reviews are cached in data/ai.json.
+# Needs the GEMINI_API_KEY repository secret; without it the bot runs on rules only.
+ai:
+  enabled: true
+  models: [gemini-flash-latest, gemini-flash-lite-latest]
+  max_per_run: 15
+  pause_seconds: 5
+  profile: |
+    Second-year Computer Science (B.Sc.) student at Sapir College, expected to graduate in 2028.
+    Lives in the south of Israel; can work in the south, from home, or in the center if housing
+    or travel is paid. Looking for a student / part-time position in a CS field.
+    Coursework: Java and C++ (OOP), data structures, systems programming (threads, synchronization),
+    computer architecture (8086 assembly), statistics, linear algebra.
+    Projects: this job-search bot (Python, GitHub Actions, Telegram, Cloudflare Workers, Gemini API),
+    a PWA training app for plant-nursery workers (JavaScript, Google Apps Script).
+    Uses Git and AI-assisted development daily.
+    No paid software experience yet. Former Deputy Commander of a naval patrol vessel (leadership,
+    operations); active reservist.
+
 # Send the owner's 🔥 alerts from GitHub Actions. Turn off once the Cloudflare
 # worker sends personal alerts to every user (including the owner).
 python_alerts: true

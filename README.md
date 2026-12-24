@@ -17,6 +17,7 @@ I built it during my second year of a Computer Science degree, after weeks of re
 - **Scores and filters**: student, junior and possible-fit roles stay; senior roles and jobs I can't apply to are dropped. Each job shows the reasons behind its score.
 - **Alerts only the best matches** on Telegram: a student position in a CS field, open to a second-year student, in the south, from home, or in the center with housing or travel paid. US internships that don't require US work authorization are flagged too.
 - **Learns from "not relevant"**: marking a job asks why (too far, not my field, requirements, company, hours). Repeated reasons become rules that hide similar jobs; a single mark only pushes them down. Every rule is shown and can be undone.
+- **Gets a second opinion from an LLM** on the jobs that matter: every alert candidate and new top-tier job is sent to Gemini with my profile, which returns a fit score, a verdict and one sentence on why ("requires C# and Azure, you know Java and C++"). A clear blocker stops the alert; the job stays in the app with the reason.
 - **Keeps the list clean**: duplicates and agency reposts are merged, closed positions are removed (a link that now lands on a general careers page means the job is gone), and alerts for jobs that closed say so on the message.
 
 Applications are always sent by me. The bot finds, sorts and reports.
@@ -56,13 +57,14 @@ flowchart TD
 - **No server.** A scheduled GitHub Actions workflow does the work and commits its state (`seen.json`, `docs/jobs.json`, `data/`) back to the repo; GitHub Pages serves the app.
 - **Respectful sources.** Only public APIs and listing pages that `robots.txt` allows. Sites that forbid scraping are read through their own alert emails, from my inbox.
 - **Each description is read once.** Facts are cached in `data/facts.json` with a version number, so improving the rules re-reads everything once and nothing more.
+- **Rules first, LLM last.** Rules filter all ~3,000 jobs for free and explain every decision. The LLM only sees the 10-20 jobs that survive, where judging the fit to one person is what rules do badly. Reviews are cached (`data/ai.json`), so each job costs one call, and the bot runs as before without an API key.
 - **Rules you can see.** Every score lists its reasons, and every learned rule can be forgotten from the app.
 - **Fails soft.** A board that's down, a Gmail error or a Telegram error never breaks a run.
 
 ## Running it yourself
 
 1. Create a Telegram bot with [@BotFather](https://t.me/BotFather) and get your chat id.
-2. Add repository secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`. Optional, for the email relay: `GMAIL_ADDRESS` and `GMAIL_APP_PASSWORD` (a Google app password).
+2. Add repository secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`. Optional, for the email relay: `GMAIL_ADDRESS` and `GMAIL_APP_PASSWORD` (a Google app password); for the LLM review, `GEMINI_API_KEY` and your profile under `ai:` in `config.yaml`.
 3. Edit [`config.yaml`](config.yaml): regions, keywords, companies, your graduation date, and the drop rules.
 4. Enable GitHub Actions, set **Settings → Pages → Source** to **GitHub Actions**, and set the bot's menu button to the Pages URL in @BotFather.
 
@@ -72,7 +74,7 @@ Run locally (alerts are printed instead of sent when no token is set):
 pip install -r requirements.txt
 python -m jobbot.main          # one scan
 python -m jobbot.main --check  # which boards work, and how many jobs each has
-python -m pytest               # 118 tests
+python -m pytest               # 124 tests
 cd worker && node --test       # 42 tests for the multi-user worker
 ```
 

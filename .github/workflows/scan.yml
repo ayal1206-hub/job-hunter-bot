@@ -59,6 +59,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python -m jobbot.main
 
       - name: Save state
@@ -66,7 +67,7 @@ jobs:
         run: |
           git config user.name "job-hunter-bot"
           git config user.email "job-hunter-bot@users.noreply.github.com"
-          git add seen.json docs/jobs.json data/facts.json data/feedback.json data/alerts.json
+          git add seen.json docs/jobs.json data/facts.json data/feedback.json data/alerts.json data/ai.json
           git diff --cached --quiet || git commit -m "Update jobs [skip ci]"
           git push
 

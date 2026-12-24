@@ -18,7 +18,7 @@ from pathlib import Path
 
 import yaml
 
-from . import learning, links
+from . import ai_review, learning, links
 from .email_alerts import fetch_alert_emails, mark_as_read
 from .pipeline import alert_reason, board_entries, email_entries, merge, signature, state
 from .scoring import tier_emoji
@@ -30,6 +30,7 @@ CONFIG_PATH = ROOT / "config.yaml"
 SEEN_PATH = ROOT / "seen.json"              # jobs already notified
 JOBS_PATH = ROOT / "docs" / "jobs.json"     # what the mini app shows
 FACTS_PATH = ROOT / "data" / "facts.json"   # cached description facts
+AI_PATH = ROOT / "data" / "ai.json"         # cached LLM reviews (see ai_review.py)
 REPORT_PATH = ROOT / "reports" / "check.txt"
 SEEN_TTL_DAYS = 180
 
@@ -163,6 +164,17 @@ def run(cfg: dict) -> int:
     learning.save_feedback(feedback)
     learning.save_alerts(alerted)   # both files always exist, for the commit step
     rules = learning.learn(feedback["items"])
+    # LLM second opinion on the jobs that can alert, plus the new top tier (see ai_review.py).
+    ai_cache = _load_json(AI_PATH, {})
+    reviewer = ai_review.Reviewer(os.environ.get("GEMINI_API_KEY"), cfg)
+    try:
+        n = ai_review.review_all(entries, ai_cache, reviewer,
+                                 lambda e: bool(alert_reason(e)) and not learning.blocked_by(e, rules))
+        print(f"AI review: {n} new review(s)" + ("" if reviewer.enabled else " (skipped: no GEMINI_API_KEY)"))
+    except Exception as exc:   # never break the run
+        print(f"AI review: failed ({type(exc).__name__}: {exc})")
+    live_keys = {e["key"] for e in entries}
+    _save_json(AI_PATH, {k: v for k, v in ai_cache.items() if k in live_keys})
     data = state(entries, cfg)
     data["learned"] = {"rules": rules, "feedback": feedback["items"][-200:]}
     _save_json(JOBS_PATH, data)
@@ -171,7 +183,7 @@ def run(cfg: dict) -> int:
     # Only the very best matches are sent (see alert_reason); the rest are in the app.
     # A repost of an already-alerted job (same title/company/place, new link) isn't sent again.
     hot = [e for e in entries if alert_reason(e) and e["key"] not in seen and "sig:" + signature(e) not in seen
-           and not learning.blocked_by(e, rules)] if cfg.get("python_alerts", True) else []
+           and not learning.blocked_by(e, rules) and not ai_review.vetoed(e)] if cfg.get("python_alerts", True) else []
     for e in hot:
         msg_id = telegram.send(format_hot(e, cfg.get("app_url")), reply_markup=learning.reason_keyboard(e["key"]))
         alerted[learning.job_id(e["key"])] = {**learning.snapshot(e), "date": today, "msg": msg_id}
