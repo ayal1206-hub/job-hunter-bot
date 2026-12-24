@@ -1,0 +1,107 @@
+{
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942598": {
+  "fit": 10,
+  "verdict": "skip",
+  "why": "המשרה היא תמיכה טכנית בבזק שאינה משרת פיתוח תוכנה המתאימה לסטודנט למדעי המחשב.",
+  "model": "gemini-flash-lite-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8954073": {
+  "fit": 20,
+  "verdict": "skip",
+  "why": "לפי הכותרת מדובר במוקד שירות ותמיכה טלפונית ולא במשרת פיתוח בתחום מדעי המחשב.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950093": {
+  "fit": 20,
+  "verdict": "skip",
+  "why": "מדובר במוקד תמיכה טכנית ולא במשרת פיתוח או תפקיד רלוונטי לסטודנט למדעי המחשב.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938269": {
+  "fit": 45,
+  "verdict": "maybe",
+  "why": "המשרה בתחום הסיסטם וה-IT ולא בפיתוח, ובהיעדר תיאור לא ברור אם היקפה מתאים למשרת סטודנט.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "comeet:Upwind:63.053": {
+  "fit": 75,
+  "verdict": "apply",
+  "why": "משרת סטודנט בענן עם אופציה מרחוק המתאימה לפרופיל, אך חסר תיאור משרה מפורט.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943813": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה היא בתחום האבטחה ואינה קשורה כלל למדעי המחשב או לפיתוח תוכנה.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942117": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה היא מזכירות רפואית ואינה קשורה לתחום מדעי המחשב, על פי כותרת המשרה בלבד.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939634": {
+  "fit": 10,
+  "verdict": "skip",
+  "why": "לפי הכותרת המשרה היא באבטחה ואינה קשורה לתחום מדעי המחשב או פיתוח תוכנה.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8952892": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "לפי הכותרת, מדובר בתפקיד שירות לקוחות שאינו קשור כלל לתחום מדעי המחשב או פיתוח תוכנה.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950176": {
+  "fit": 5,
+  "verdict": "skip",
+  "why": "לפי הכותרת מדובר בעבודת פיקוח בתחבורה ציבורית ללא שום קשר לתחום התוכנה או מדעי המחשב.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8860921": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "משרת שמירה ואבטחה שאינה קשורה לתחום מדעי המחשב או לפיתוח תוכנה.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8949451": {
+  "fit": 10,
+  "verdict": "skip",
+  "why": "לפי הכותרת, מדובר בהדרכה במרכז מבקרים ואינה קשורה לתחום מדעי המחשב או פיתוח תוכנה.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943980": {
+  "fit": 10,
+  "verdict": "skip",
+  "why": "המשרה היא תפקיד אדמיניסטרטיבי ותפעולי שאינו קשור לתחום מדעי המחשב או פיתוח תוכנה.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943785": {
+  "fit": 10,
+  "verdict": "skip",
+  "why": "משרת אבטחה שאינה קשורה כלל לתחום מדעי המחשב או לפיתוח תוכנה.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943793": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "משרת אבטחה שאינה קשורה לתחום מדעי המחשב או לפיתוח תוכנה.",
+  "model": "gemini-flash-latest",
+  "v": 1
+ }
+}

@@ -1153,21 +1153,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:AllCloud:3B.47E": {
-  "years": 5,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": true,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Claroty:EA.471": {
   "years": 3,
   "employment": "full",
