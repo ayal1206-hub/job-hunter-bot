@@ -116,7 +116,10 @@ ai:
   profile: |
     Second-year Computer Science (B.Sc.) student at Sapir College, expected to graduate in 2028.
     Lives in the south of Israel; can work in the south, from home, or in the center if housing
-    or travel is paid. Looking for a student / part-time position in a CS field.
+    or travel is paid. Looking for a student / part-time position in any tech track: software
+    development, QA, technical support / IT / NOC, data / BI, DevOps / cloud, or cyber. Support,
+    IT and QA student roles ARE a good fit (a common first job for CS students), not a mismatch.
+    Non-tech general jobs (security guard, secretary, sales) are not his target.
     Coursework: Java and C++ (OOP), data structures, systems programming (threads, synchronization),
     computer architecture (8086 assembly), statistics, linear algebra.
     Projects: this job-search bot (Python, GitHub Actions, Telegram, Cloudflare Workers, Gemini API),

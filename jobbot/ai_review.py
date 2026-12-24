@@ -20,7 +20,7 @@ import requests
 from .details import fetch_description
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-VERSION = 1
+VERSION = 2
 DESCRIPTION_CHARS = 6000
 
 SCHEMA = {
