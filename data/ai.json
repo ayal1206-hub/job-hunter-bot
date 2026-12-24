@@ -103,5 +103,89 @@
   "why": "משרת אבטחה שאינה קשורה לתחום מדעי המחשב או לפיתוח תוכנה.",
   "model": "gemini-flash-latest",
   "v": 1
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943812": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה היא תפקיד מאבטח שאינו קשור לתחום הלימודים או לפיתוח תוכנה.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8135779": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "משרת אבטחה כללית שאינה בתחום הטכנולוגי ואינה רלוונטית כלל לפרופיל המועמד לפי כותרת המשרה.",
+  "model": "gemini-flash-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=7794348": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה היא תפקיד אבטחה כללי בסורוקה ואינה מתאימה למסלול הפיתוח או הטכנולוגי המבוקש.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8940744": {
+  "fit": 10,
+  "verdict": "skip",
+  "why": "המשרה המוצעת היא שירות לקוחות בתחום התיירות ולא תפקיד טכנולוגי כמבוקש.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8949362": {
+  "fit": 40,
+  "verdict": "skip",
+  "why": "המשרה מתמקדת בשירות דיגיטלי ובק אופיס כללי, שאינם משרת פיתוח או טכנולוגית המותאמת לסטודנט למדעי המחשב.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8945619": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה היא ראש צוות מחסן ממוחשב, שאינה מתאימה לסטודנט למדעי המחשב המחפש תפקיד טכנולוגי.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8937984": {
+  "fit": 10,
+  "verdict": "skip",
+  "why": "המשרה היא בתחום שירות הלקוחות בתיירות ואינה תואמת את מסלול הפיתוח הטכנולוגי המבוקש.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8955371": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "התפקיד המוצע הוא משרת פקידות כללית ולא משרת פיתוח או טכנולוגיה המזדהה עם פרופיל הסטודנט.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8955385": {
+  "fit": 15,
+  "verdict": "skip",
+  "why": "המשרה מתוארת כנציג בק אופיס כללי ולא תפקיד טכנולוגי מתאים לסטודנט למדעי המחשב.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944009": {
+  "fit": 75,
+  "verdict": "maybe",
+  "why": "המשרה מתאימה להוראת מבוא למדעי המחשב ופייתון, אך מיועדת לסטודנטית וחסר תיאור משרה מלא.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8894880": {
+  "fit": 10,
+  "verdict": "skip",
+  "why": "המשרה מתוארת כייעוץ לימודים ולא תפקיד טכנולוגי או פיתוח תוכנה.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942972": {
+  "fit": 40,
+  "verdict": "skip",
+  "why": "המשרה מיועדת להדרכה טכנולוגית ולא לפיתוח או תפקיד סטודנט טכני, ולכן אינה מתאימה לפרופיל שלו.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
  }
 }

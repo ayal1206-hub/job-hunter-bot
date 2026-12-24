@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:43:15+00:00",
+ "generated_at": "2026-12-24T12:55:15+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943813",
@@ -152,17 +152,11 @@
    "reasons": [
     "משרת סטודנט",
     "בדרום",
-    "תחום שבחרת",
-    "🤖 לא מתאים (0): לפי הכותרת, מדובר בתפקיד שירות לקוחות שאינו קשור כלל לתחום מדעי המחשב או פיתוח תוכנה."
+    "תחום שבחרת"
    ],
    "cv": "general",
    "first_seen": "2026-12-22",
-   "owner_only": true,
-   "ai": {
-    "fit": 0,
-    "verdict": "skip",
-    "why": "לפי הכותרת, מדובר בתפקיד שירות לקוחות שאינו קשור כלל לתחום מדעי המחשב או פיתוח תוכנה."
-   }
+   "owner_only": true
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950176",
@@ -192,17 +186,11 @@
    "reasons": [
     "משרת סטודנט",
     "בדרום",
-    "תחום שבחרת",
-    "🤖 לא מתאים (5): לפי הכותרת מדובר בעבודת פיקוח בתחבורה ציבורית ללא שום קשר לתחום התוכנה או מדעי המחשב."
+    "תחום שבחרת"
    ],
    "cv": "general",
    "first_seen": "2026-12-21",
-   "owner_only": true,
-   "ai": {
-    "fit": 5,
-    "verdict": "skip",
-    "why": "לפי הכותרת מדובר בעבודת פיקוח בתחבורה ציבורית ללא שום קשר לתחום התוכנה או מדעי המחשב."
-   }
+   "owner_only": true
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8860921",
@@ -352,17 +340,11 @@
    "reasons": [
     "משרת סטודנט",
     "היברידי / מהבית",
-    "בדרום",
-    "🤖 לא מתאים (10): המשרה היא תמיכה טכנית בבזק שאינה משרת פיתוח תוכנה המתאימה לסטודנט למדעי המחשב."
+    "בדרום"
    ],
    "cv": "tech",
    "first_seen": "2026-12-15",
-   "owner_only": true,
-   "ai": {
-    "fit": 10,
-    "verdict": "skip",
-    "why": "המשרה היא תמיכה טכנית בבזק שאינה משרת פיתוח תוכנה המתאימה לסטודנט למדעי המחשב."
-   }
+   "owner_only": true
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943785",
@@ -472,11 +454,17 @@
    "reasons": [
     "משרת סטודנט",
     "בדרום",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (0): המשרה היא תפקיד מאבטח שאינו קשור לתחום הלימודים או לפיתוח תוכנה."
    ],
    "cv": "general",
    "first_seen": "2026-12-15",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 0,
+    "verdict": "skip",
+    "why": "המשרה היא תפקיד מאבטח שאינו קשור לתחום הלימודים או לפיתוח תוכנה."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8135779",
@@ -506,11 +494,17 @@
    "reasons": [
     "משרת סטודנט",
     "בדרום",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (0): משרת אבטחה כללית שאינה בתחום הטכנולוגי ואינה רלוונטית כלל לפרופיל המועמד לפי כותרת המשרה."
    ],
    "cv": "general",
    "first_seen": "2026-12-15",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 0,
+    "verdict": "skip",
+    "why": "משרת אבטחה כללית שאינה בתחום הטכנולוגי ואינה רלוונטית כלל לפרופיל המועמד לפי כותרת המשרה."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=7794348",
@@ -540,11 +534,17 @@
    "reasons": [
     "משרת סטודנט",
     "בדרום",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (0): המשרה היא תפקיד אבטחה כללי בסורוקה ואינה מתאימה למסלול הפיתוח או הטכנולוגי המבוקש."
    ],
    "cv": "general",
    "first_seen": "2026-12-13",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 0,
+    "verdict": "skip",
+    "why": "המשרה היא תפקיד אבטחה כללי בסורוקה ואינה מתאימה למסלול הפיתוח או הטכנולוגי המבוקש."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8940744",
@@ -574,11 +574,17 @@
    "reasons": [
     "משרת סטודנט",
     "בדרום",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (10): המשרה המוצעת היא שירות לקוחות בתחום התיירות ולא תפקיד טכנולוגי כמבוקש."
    ],
    "cv": "general",
    "first_seen": "2026-12-13",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 10,
+    "verdict": "skip",
+    "why": "המשרה המוצעת היא שירות לקוחות בתחום התיירות ולא תפקיד טכנולוגי כמבוקש."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8949362",
@@ -608,11 +614,17 @@
    "reasons": [
     "משרת סטודנט",
     "בדרום",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (40): המשרה מתמקדת בשירות דיגיטלי ובק אופיס כללי, שאינם משרת פיתוח או טכנולוגית המותאמת לסטודנט למדעי המחשב."
    ],
    "cv": "general",
    "first_seen": "2026-12-11",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 40,
+    "verdict": "skip",
+    "why": "המשרה מתמקדת בשירות דיגיטלי ובק אופיס כללי, שאינם משרת פיתוח או טכנולוגית המותאמת לסטודנט למדעי המחשב."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8945619",
@@ -642,11 +654,17 @@
    "reasons": [
     "משרת סטודנט",
     "בדרום",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (0): המשרה היא ראש צוות מחסן ממוחשב, שאינה מתאימה לסטודנט למדעי המחשב המחפש תפקיד טכנולוגי."
    ],
    "cv": "general",
    "first_seen": "2026-12-11",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 0,
+    "verdict": "skip",
+    "why": "המשרה היא ראש צוות מחסן ממוחשב, שאינה מתאימה לסטודנט למדעי המחשב המחפש תפקיד טכנולוגי."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8937984",
@@ -676,11 +694,17 @@
    "reasons": [
     "משרת סטודנט",
     "בדרום",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (10): המשרה היא בתחום שירות הלקוחות בתיירות ואינה תואמת את מסלול הפיתוח הטכנולוגי המבוקש."
    ],
    "cv": "general",
    "first_seen": "2026-12-11",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 10,
+    "verdict": "skip",
+    "why": "המשרה היא בתחום שירות הלקוחות בתיירות ואינה תואמת את מסלול הפיתוח הטכנולוגי המבוקש."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8954073",
@@ -709,17 +733,11 @@
    "tier": "hot",
    "reasons": [
     "משרת סטודנט",
-    "בדרום",
-    "🤖 לא מתאים (20): לפי הכותרת מדובר במוקד שירות ותמיכה טלפונית ולא במשרת פיתוח בתחום מדעי המחשב."
+    "בדרום"
    ],
    "cv": "tech",
    "first_seen": "2026-12-23",
-   "owner_only": true,
-   "ai": {
-    "fit": 20,
-    "verdict": "skip",
-    "why": "לפי הכותרת מדובר במוקד שירות ותמיכה טלפונית ולא במשרת פיתוח בתחום מדעי המחשב."
-   }
+   "owner_only": true
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8950093",
@@ -787,11 +805,17 @@
    "tier": "hot",
    "reasons": [
     "משרת סטודנט",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (0): התפקיד המוצע הוא משרת פקידות כללית ולא משרת פיתוח או טכנולוגיה המזדהה עם פרופיל הסטודנט."
    ],
    "cv": "general",
    "first_seen": "2026-12-24",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 0,
+    "verdict": "skip",
+    "why": "התפקיד המוצע הוא משרת פקידות כללית ולא משרת פיתוח או טכנולוגיה המזדהה עם פרופיל הסטודנט."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8955385",
@@ -820,11 +844,17 @@
    "tier": "hot",
    "reasons": [
     "משרת סטודנט",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (15): המשרה מתוארת כנציג בק אופיס כללי ולא תפקיד טכנולוגי מתאים לסטודנט למדעי המחשב."
    ],
    "cv": "general",
    "first_seen": "2026-12-24",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 15,
+    "verdict": "skip",
+    "why": "המשרה מתוארת כנציג בק אופיס כללי ולא תפקיד טכנולוגי מתאים לסטודנט למדעי המחשב."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944009",
@@ -853,11 +883,17 @@
    "tier": "hot",
    "reasons": [
     "משרת סטודנט",
-    "בדרום"
+    "בדרום",
+    "🤖 אולי (75): המשרה מתאימה להוראת מבוא למדעי המחשב ופייתון, אך מיועדת לסטודנטית וחסר תיאור משרה מלא."
    ],
    "cv": "tech",
    "first_seen": "2026-12-16",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 75,
+    "verdict": "maybe",
+    "why": "המשרה מתאימה להוראת מבוא למדעי המחשב ופייתון, אך מיועדת לסטודנטית וחסר תיאור משרה מלא."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8894880",
@@ -889,11 +925,17 @@
     "ללא ניסיון",
     "משרה חלקית",
     "בדרום",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (10): המשרה מתוארת כייעוץ לימודים ולא תפקיד טכנולוגי או פיתוח תוכנה."
    ],
    "cv": "general",
    "first_seen": "2026-12-12",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 10,
+    "verdict": "skip",
+    "why": "המשרה מתוארת כייעוץ לימודים ולא תפקיד טכנולוגי או פיתוח תוכנה."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938269",
@@ -997,11 +1039,17 @@
     "משרה חלקית",
     "היברידי / מהבית",
     "בדרום",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (40): המשרה מיועדת להדרכה טכנולוגית ולא לפיתוח או תפקיד סטודנט טכני, ולכן אינה מתאימה לפרופיל שלו."
    ],
    "cv": "general",
    "first_seen": "2026-12-15",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 40,
+    "verdict": "skip",
+    "why": "המשרה מיועדת להדרכה טכנולוגית ולא לפיתוח או תפקיד סטודנט טכני, ולכן אינה מתאימה לפרופיל שלו."
+   }
   },
   {
    "key": "comeet:Upwind:63.053",
@@ -1030,17 +1078,11 @@
    "tier": "hot",
    "reasons": [
     "משרת סטודנט",
-    "היברידי / מהבית",
-    "🤖 מתאים (75): משרת סטודנט בענן עם אופציה מרחוק המתאימה לפרופיל, אך חסר תיאור משרה מפורט."
+    "היברידי / מהבית"
    ],
    "cv": "tech",
    "first_seen": "2026-10-28",
-   "owner_only": false,
-   "ai": {
-    "fit": 75,
-    "verdict": "apply",
-    "why": "משרת סטודנט בענן עם אופציה מרחוק המתאימה לפרופיל, אך חסר תיאור משרה מפורט."
-   }
+   "owner_only": false
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8784887",
@@ -1320,14 +1362,14 @@
    "owner_only": true
   },
   {
-   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8953691",
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8951793",
    "source": "alljob",
    "origin": "email",
    "company": "מש\"א / הדרכה / השמה / בתי תוכנ",
    "title": "9,500 ש\"ח לפקיד /ת שירות ובק אופיס בחברה מובילה!",
    "location": "מספר אזורים",
    "region": "any",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8953691",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8951793",
    "field": "office",
    "field_label": "משרדי",
    "level": "possible",
@@ -1619,40 +1661,6 @@
    "owner_only": false
   },
   {
-   "key": "comeet:Upwind:1F.574",
-   "source": "comeet",
-   "origin": "board",
-   "company": "Upwind",
-   "title": "Junior Software Engineer, Platforms",
-   "location": "Ramat Gan, Tel Aviv",
-   "region": "center",
-   "url": "https://www.upwind.io/careers/junior-software-engineer-platforms-1f-574",
-   "field": "dev",
-   "field_label": "פיתוח",
-   "level": "junior",
-   "employment": "full",
-   "years": 1,
-   "hybrid": false,
-   "degree": "bsc_done",
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": false,
-   "score": 0,
-   "tier": "long",
-   "reasons": [
-    "ג'וניור",
-    "שנת ניסיון",
-    "דורש תואר גמור"
-   ],
-   "cv": "tech",
-   "first_seen": "2026-12-22",
-   "owner_only": false
-  },
-  {
    "key": "comeet:VAST Data:14.673",
    "source": "comeet",
    "origin": "board",
@@ -1911,6 +1919,73 @@
    ],
    "cv": "tech",
    "first_seen": "2026-11-25",
+   "owner_only": false
+  },
+  {
+   "key": "greenhouse:Cato Networks:4961284101",
+   "source": "greenhouse",
+   "origin": "board",
+   "company": "Cato Networks",
+   "title": "Support Enablement Engineer",
+   "location": "Tel Aviv District, Israel",
+   "region": "center",
+   "url": "https://www.catonetworks.com/careers/careers-post/4961284101?gh_jid=4961284101",
+   "field": "support",
+   "field_label": "תמיכה / IT",
+   "level": "possible",
+   "employment": "full",
+   "years": 2,
+   "hybrid": false,
+   "degree": null,
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": -2,
+   "tier": "long",
+   "reasons": [
+    "בלי רמה מוגדרת",
+    "דורש 2+ שנות ניסיון"
+   ],
+   "cv": "tech",
+   "first_seen": "2026-12-24",
+   "owner_only": false
+  },
+  {
+   "key": "comeet:Deloitte Israel:52.770",
+   "source": "comeet",
+   "origin": "board",
+   "company": "Deloitte Israel",
+   "title": "DevOps Engineer",
+   "location": "Tel Aviv, Tel-Aviv",
+   "region": "center",
+   "url": "https://careers.deloitte.co.il/position/52-770-en/",
+   "field": "devops",
+   "field_label": "DevOps / ענן",
+   "level": "possible",
+   "employment": "full",
+   "years": null,
+   "hybrid": true,
+   "degree": "bsc_done",
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": -2,
+   "tier": "long",
+   "reasons": [
+    "בלי רמה מוגדרת",
+    "דורש תואר גמור",
+    "היברידי / מהבית"
+   ],
+   "cv": "tech",
+   "first_seen": "2026-12-24",
    "owner_only": false
   },
   {
@@ -2563,7 +2638,7 @@
    "title": "Data Analyst",
    "location": "Petah-Tikva, Israel, Petah Tikva",
    "region": "center",
-   "url": "https://www.global-e.com/jobs/10-379?t=1791903630120",
+   "url": "https://www.global-e.com/careers/10-379/",
    "field": "data",
    "field_label": "דאטה / BI",
    "level": "possible",
