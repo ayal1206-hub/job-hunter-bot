@@ -13,7 +13,7 @@ export class FakeKV {
 }
 
 export const TOKEN = "123456:TEST-token";
-export const OWNER = 276824695;
+export const OWNER = 123456789;
 
 export function makeEnv(extra = {}) {
   return {
