@@ -20,13 +20,6 @@
   "model": "gemini-flash-latest",
   "v": 1
  },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938269": {
-  "fit": 45,
-  "verdict": "maybe",
-  "why": "המשרה בתחום הסיסטם וה-IT ולא בפיתוח, ובהיעדר תיאור לא ברור אם היקפה מתאים למשרת סטודנט.",
-  "model": "gemini-flash-latest",
-  "v": 1
- },
  "comeet:Upwind:63.053": {
   "fit": 75,
   "verdict": "apply",
@@ -129,27 +122,6 @@
   "fit": 10,
   "verdict": "skip",
   "why": "המשרה המוצעת היא שירות לקוחות בתחום התיירות ולא תפקיד טכנולוגי כמבוקש.",
-  "model": "gemini-flash-lite-latest",
-  "v": 2
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8949362": {
-  "fit": 40,
-  "verdict": "skip",
-  "why": "המשרה מתמקדת בשירות דיגיטלי ובק אופיס כללי, שאינם משרת פיתוח או טכנולוגית המותאמת לסטודנט למדעי המחשב.",
-  "model": "gemini-flash-lite-latest",
-  "v": 2
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8945619": {
-  "fit": 0,
-  "verdict": "skip",
-  "why": "המשרה היא ראש צוות מחסן ממוחשב, שאינה מתאימה לסטודנט למדעי המחשב המחפש תפקיד טכנולוגי.",
-  "model": "gemini-flash-lite-latest",
-  "v": 2
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8937984": {
-  "fit": 10,
-  "verdict": "skip",
-  "why": "המשרה היא בתחום שירות הלקוחות בתיירות ואינה תואמת את מסלול הפיתוח הטכנולוגי המבוקש.",
   "model": "gemini-flash-lite-latest",
   "v": 2
  },
