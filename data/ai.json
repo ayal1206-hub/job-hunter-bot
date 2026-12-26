@@ -173,5 +173,19 @@
   "why": "משרת אבטחה כללית שאינה בתחום הטכנולוגי ואינה תואמת את היעדים המקצועיים שלו.",
   "model": "gemini-flash-latest",
   "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8795761": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה היא בתחום האבטחה הפיזית ולא פיתוח תוכנה או טכנולוגיה.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8795770": {
+  "fit": 5,
+  "verdict": "skip",
+  "why": "משרת אבטחה פיזית שאינה מתאימה לסטודנט למדעי המחשב שמחפש תפקיד טכנולוגי.",
+  "model": "gemini-flash-latest",
+  "v": 2
  }
 }
