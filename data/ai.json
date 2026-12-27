@@ -146,13 +146,6 @@
   "model": "gemini-flash-lite-latest",
   "v": 2
  },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8894880": {
-  "fit": 10,
-  "verdict": "skip",
-  "why": "המשרה מתוארת כייעוץ לימודים ולא תפקיד טכנולוגי או פיתוח תוכנה.",
-  "model": "gemini-flash-lite-latest",
-  "v": 2
- },
  "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942972": {
   "fit": 40,
   "verdict": "skip",
@@ -165,13 +158,6 @@
   "verdict": "skip",
   "why": "המשרה היא בתחום האבטחה הפיזית ואינה קשורה לתחום מדעי המחשב או פיתוח תוכנה.",
   "model": "gemini-flash-lite-latest",
-  "v": 2
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8908447": {
-  "fit": 0,
-  "verdict": "skip",
-  "why": "משרת אבטחה כללית שאינה בתחום הטכנולוגי ואינה תואמת את היעדים המקצועיים שלו.",
-  "model": "gemini-flash-latest",
   "v": 2
  },
  "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8795761": {
