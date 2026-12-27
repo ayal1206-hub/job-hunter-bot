@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:16:28+00:00",
+ "generated_at": "2026-12-27T22:41:28+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943813",
@@ -1388,7 +1388,7 @@
    "title": "NOC Engineer- Student Position",
    "location": "Petah-Tikva, Israel, Petah Tikva",
    "region": "center",
-   "url": "https://www.global-e.com/jobs/bc-84d",
+   "url": "https://www.global-e.com/careers/bc-84d/",
    "field": "support",
    "field_label": "תמיכה / IT",
    "level": "student",
@@ -1412,6 +1412,39 @@
    "cv": "tech",
    "first_seen": "2026-11-22",
    "owner_only": false
+  },
+  {
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8959162",
+   "source": "alljob",
+   "origin": "email",
+   "company": "AllJobs",
+   "title": "מאבטחים/ות ובודקים/ות ביטחוניים/ות",
+   "location": "דרום ושומרון",
+   "region": "any",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8959162",
+   "field": "security",
+   "field_label": "אבטחה",
+   "level": "possible",
+   "employment": "full",
+   "years": null,
+   "hybrid": false,
+   "degree": null,
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": 2,
+   "tier": "long",
+   "reasons": [
+    "בלי רמה מוגדרת",
+    "תחום שבחרת"
+   ],
+   "cv": "general",
+   "first_seen": "2026-12-27",
+   "owner_only": true
   },
   {
    "key": "email:https://www.linkedin.com/jobs/view/4506179011/",
