@@ -2576,5 +2576,50 @@
   "final_year": false,
   "min_study_year": null,
   "v": 12
+ },
+ "greenhouse:Riskified:8785367002": {
+  "years": 3,
+  "employment": "full",
+  "hybrid": true,
+  "degree": "bsc_done",
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": true,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:Global-e:D7.773": {
+  "years": 2,
+  "employment": "full",
+  "hybrid": true,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:Upwind:37.77D": {
+  "years": null,
+  "employment": "full",
+  "hybrid": false,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
  }
 }
