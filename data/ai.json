@@ -41,13 +41,6 @@
   "model": "gemini-flash-latest",
   "v": 1
  },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939634": {
-  "fit": 10,
-  "verdict": "skip",
-  "why": "לפי הכותרת המשרה היא באבטחה ואינה קשורה לתחום מדעי המחשב או פיתוח תוכנה.",
-  "model": "gemini-flash-latest",
-  "v": 1
- },
  "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8952892": {
   "fit": 0,
   "verdict": "skip",
@@ -109,20 +102,6 @@
   "verdict": "skip",
   "why": "משרת אבטחה כללית שאינה בתחום הטכנולוגי ואינה רלוונטית כלל לפרופיל המועמד לפי כותרת המשרה.",
   "model": "gemini-flash-latest",
-  "v": 2
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=7794348": {
-  "fit": 0,
-  "verdict": "skip",
-  "why": "המשרה היא תפקיד אבטחה כללי בסורוקה ואינה מתאימה למסלול הפיתוח או הטכנולוגי המבוקש.",
-  "model": "gemini-flash-lite-latest",
-  "v": 2
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8940744": {
-  "fit": 10,
-  "verdict": "skip",
-  "why": "המשרה המוצעת היא שירות לקוחות בתחום התיירות ולא תפקיד טכנולוגי כמבוקש.",
-  "model": "gemini-flash-lite-latest",
   "v": 2
  },
  "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8955371": {

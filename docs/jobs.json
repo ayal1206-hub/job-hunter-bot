@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T22:41:28+00:00",
+ "generated_at": "2026-12-28T02:26:36+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943813",
@@ -81,47 +81,6 @@
     "fit": 0,
     "verdict": "skip",
     "why": "המשרה היא מזכירות רפואית ואינה קשורה לתחום מדעי המחשב, על פי כותרת המשרה בלבד."
-   }
-  },
-  {
-   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939634",
-   "source": "alljob",
-   "origin": "email",
-   "company": "מיקוד אבטחה",
-   "title": "מאבטח /ת רמה א' למשרדי כיל ברום - באר שבע - שכר 52 ש\"ח",
-   "location": "באר שבע",
-   "region": "south",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939634",
-   "field": "security",
-   "field_label": "אבטחה",
-   "level": "student",
-   "employment": "student",
-   "years": 0,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": false,
-   "score": 11,
-   "tier": "hot",
-   "reasons": [
-    "משרת סטודנט",
-    "ללא ניסיון",
-    "בדרום",
-    "תחום שבחרת",
-    "🤖 לא מתאים (10): לפי הכותרת המשרה היא באבטחה ואינה קשורה לתחום מדעי המחשב או פיתוח תוכנה."
-   ],
-   "cv": "general",
-   "first_seen": "2026-12-13",
-   "owner_only": true,
-   "ai": {
-    "fit": 10,
-    "verdict": "skip",
-    "why": "לפי הכותרת המשרה היא באבטחה ואינה קשורה לתחום מדעי המחשב או פיתוח תוכנה."
    }
   },
   {
@@ -624,86 +583,6 @@
     "fit": 0,
     "verdict": "skip",
     "why": "משרת אבטחה כללית שאינה בתחום הטכנולוגי ואינה רלוונטית כלל לפרופיל המועמד לפי כותרת המשרה."
-   }
-  },
-  {
-   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=7794348",
-   "source": "alljob",
-   "origin": "email",
-   "company": "קבוצת T &M ישראל סניף ב\"ש",
-   "title": "דרושים למערך האבטחה של המרכז הרפואי סורוקה עד 51 ש\"ח",
-   "location": "באר שבע",
-   "region": "south",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=7794348",
-   "field": "security",
-   "field_label": "אבטחה",
-   "level": "student",
-   "employment": "student",
-   "years": null,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": false,
-   "score": 9,
-   "tier": "hot",
-   "reasons": [
-    "משרת סטודנט",
-    "בדרום",
-    "תחום שבחרת",
-    "🤖 לא מתאים (0): המשרה היא תפקיד אבטחה כללי בסורוקה ואינה מתאימה למסלול הפיתוח או הטכנולוגי המבוקש."
-   ],
-   "cv": "general",
-   "first_seen": "2026-12-13",
-   "owner_only": true,
-   "ai": {
-    "fit": 0,
-    "verdict": "skip",
-    "why": "המשרה היא תפקיד אבטחה כללי בסורוקה ואינה מתאימה למסלול הפיתוח או הטכנולוגי המבוקש."
-   }
-  },
-  {
-   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8940744",
-   "source": "alljob",
-   "origin": "email",
-   "company": "אורטל משאבי אנוש (באר שבע)",
-   "title": "דרוש /ה נציג /ת שירות לקוחות בתחום התיירות | תפקיד משמעותי עם ערך!!!שכר גבוה",
-   "location": "אשדוד, קרית מלאכי, קרית גת ואשקלון",
-   "region": "south",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8940744",
-   "field": "office",
-   "field_label": "משרדי",
-   "level": "student",
-   "employment": "student",
-   "years": null,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": false,
-   "score": 9,
-   "tier": "hot",
-   "reasons": [
-    "משרת סטודנט",
-    "בדרום",
-    "תחום שבחרת",
-    "🤖 לא מתאים (10): המשרה המוצעת היא שירות לקוחות בתחום התיירות ולא תפקיד טכנולוגי כמבוקש."
-   ],
-   "cv": "general",
-   "first_seen": "2026-12-13",
-   "owner_only": true,
-   "ai": {
-    "fit": 10,
-    "verdict": "skip",
-    "why": "המשרה המוצעת היא שירות לקוחות בתחום התיירות ולא תפקיד טכנולוגי כמבוקש."
    }
   },
   {
@@ -2267,7 +2146,7 @@
    "title": "Security Analyst - Temporary position",
    "location": "Petah-Tikva, Israel, Petah Tikva (Remote)",
    "region": "center",
-   "url": "https://www.comeet.com/jobs/global-e/62.002/security-analyst---temporary-position/D7.773",
+   "url": "https://www.global-e.com/careers/d7-773/",
    "field": "cyber",
    "field_label": "סייבר",
    "level": "possible",
