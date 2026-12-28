@@ -344,21 +344,6 @@
   "min_study_year": null,
   "v": 12
  },
- "greenhouse:Wiz:4422889006": {
-  "years": 5,
-  "employment": "full",
-  "hybrid": false,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": true,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "greenhouse:Wiz:4681239006": {
   "years": 5,
   "employment": "full",
@@ -1512,21 +1497,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:DRS RADA:CA.37A": {
-  "years": null,
-  "employment": "full",
-  "hybrid": false,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Team8:99.576": {
   "years": 4,
   "employment": "full",
@@ -1962,21 +1932,6 @@
   "min_study_year": null,
   "v": 12
  },
- "greenhouse:MongoDB:8462940": {
-  "years": null,
-  "employment": "student",
-  "hybrid": true,
-  "degree": "bsc_done",
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": true,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:VAST Data:14.673": {
   "years": null,
   "employment": "full",
@@ -2382,21 +2337,6 @@
   "min_study_year": null,
   "v": 12
  },
- "comeet:Claroty:2E.57C": {
-  "years": 4,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": false,
-  "relocation": true,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:AllCloud:17.777": {
   "years": 3,
   "employment": "full",
@@ -2517,21 +2457,6 @@
   "min_study_year": null,
   "v": 12
  },
- "greenhouse:Riskified:9000349002": {
-  "years": 4,
-  "employment": "full",
-  "hybrid": true,
-  "degree": null,
-  "min_gpa": null,
-  "years_left": null,
-  "other_field": false,
-  "remote": true,
-  "relocation": false,
-  "no_sponsorship": false,
-  "final_year": false,
-  "min_study_year": null,
-  "v": 12
- },
  "comeet:Upwind:8F.570": {
   "years": 3,
   "employment": "full",
@@ -2594,6 +2519,21 @@
  },
  "comeet:Upwind:37.77D": {
   "years": null,
+  "employment": "full",
+  "hybrid": false,
+  "degree": null,
+  "min_gpa": null,
+  "years_left": null,
+  "other_field": false,
+  "remote": false,
+  "relocation": false,
+  "no_sponsorship": false,
+  "final_year": false,
+  "min_study_year": null,
+  "v": 12
+ },
+ "comeet:Team8:18.777": {
+  "years": 3,
   "employment": "full",
   "hybrid": false,
   "degree": null,

@@ -152,5 +152,26 @@
   "why": "משרת אבטחה פיזית שאינה מתאימה לסטודנט למדעי המחשב שמחפש תפקיד טכנולוגי.",
   "model": "gemini-flash-latest",
   "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8959513": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה המוצעת היא תפקיד פקידותי כללי ולא משרת סטודנט טכנולוגית.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8960375": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה המוצעת היא מזכיר או מזכיר ת אחזקה אדמיניסטרטיבי ת, מה שלא תואם את תחום לימודי מדעי המחשב שלו.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8120299": {
+  "fit": 75,
+  "verdict": "maybe",
+  "why": "המשרה מתאימה כתמיכה טכנית לסטודנט למדעי המחשב, אך תיאור המשרה חסר.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
  }
 }
