@@ -173,5 +173,26 @@
   "why": "משרת אבטחה פיזית שאינה בתחום הטכנולוגי ואינה מתאימה למטרות הקריירה של המועמד.",
   "model": "gemini-flash-latest",
   "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943857": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה היא מאבטח פיזי במשרד הבריאות, ולכן אינה מתאימה למסלול הטכנולוגי המבוקש על ידי המועמד.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8935963": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה היא תפקיד אבטחה כללי ולא פיתוח תוכנה או משרה טכנולוגית.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "comeet:VAST Data:DB.47F": {
+  "fit": 20,
+  "verdict": "skip",
+  "why": "המשרה היא תפקיד אדמיניסטרטיבי ותפעולי במשרד בתל אביב, שאינו תואם את מסלול הפיתוח והטכנולוגיה המבוקש.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
  }
 }
