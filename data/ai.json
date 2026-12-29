@@ -194,5 +194,33 @@
   "why": "המשרה היא תפקיד אדמיניסטרטיבי ותפעולי במשרד בתל אביב, שאינו תואם את מסלול הפיתוח והטכנולוגיה המבוקש.",
   "model": "gemini-flash-lite-latest",
   "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8961960": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה מוגדרת כמוקדן אבטחה כללי ואינה תואמת את תחום הלימודים והפיתוח של המועמד.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943804": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "משרת אבטחה פיזית שאינה בתחום הטכנולוגי ואינה תואמת את חיפוש העבודה שלו.",
+  "model": "gemini-flash-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8962092": {
+  "fit": 20,
+  "verdict": "skip",
+  "why": "המשרה היא בתפעול ו-Back Office, תחום שאינו ממוקד בפיתוח טכנולוגי או במדעי המחשב.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943807": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "משרת אבטחה וסיור שאינה קשורה לתחום הטכנולוגי או ללימודי מדעי המחשב.",
+  "model": "gemini-flash-latest",
+  "v": 2
  }
 }

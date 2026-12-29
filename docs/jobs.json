@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:05:29+00:00",
+ "generated_at": "2026-12-29T21:41:07+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943857",
@@ -40,6 +40,47 @@
     "fit": 0,
     "verdict": "skip",
     "why": "המשרה היא מאבטח פיזי במשרד הבריאות, ולכן אינה מתאימה למסלול הטכנולוגי המבוקש על ידי המועמד."
+   }
+  },
+  {
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8961960",
+   "source": "alljob",
+   "origin": "email",
+   "company": "ל.י.א.ל כח אדם - סניף אשדוד",
+   "title": "דרוש /ה מוקדן לחדר אבטחה מתאים לסטודנטים!!",
+   "location": "אשדוד, באר טוביה, קרית מלאכי, קרית גת ואשקלון",
+   "region": "south",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8961960",
+   "field": "security",
+   "field_label": "אבטחה",
+   "level": "student",
+   "employment": "student",
+   "years": 0,
+   "hybrid": false,
+   "degree": null,
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": 11,
+   "tier": "hot",
+   "reasons": [
+    "משרת סטודנט",
+    "ללא ניסיון",
+    "בדרום",
+    "תחום שבחרת",
+    "🤖 לא מתאים (0): המשרה מוגדרת כמוקדן אבטחה כללי ואינה תואמת את תחום הלימודים והפיתוח של המועמד."
+   ],
+   "cv": "general",
+   "first_seen": "2026-12-29",
+   "owner_only": true,
+   "ai": {
+    "fit": 0,
+    "verdict": "skip",
+    "why": "המשרה מוגדרת כמוקדן אבטחה כללי ואינה תואמת את תחום הלימודים והפיתוח של המועמד."
    }
   },
   {
@@ -151,11 +192,57 @@
    "reasons": [
     "משרת סטודנט",
     "בדרום",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (0): משרת אבטחה פיזית שאינה בתחום הטכנולוגי ואינה תואמת את חיפוש העבודה שלו."
    ],
    "cv": "general",
    "first_seen": "2026-12-29",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 0,
+    "verdict": "skip",
+    "why": "משרת אבטחה פיזית שאינה בתחום הטכנולוגי ואינה תואמת את חיפוש העבודה שלו."
+   }
+  },
+  {
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8962092",
+   "source": "alljob",
+   "origin": "email",
+   "company": "אורטל משאבי אנוש (באר שבע)",
+   "title": "דרוש /ה רכז /ת תפעול ו-Back Office - הזדמנות להשתלב בתפקיד מרכזי, מגוון ודינמי!",
+   "location": "אשדוד ואשקלון",
+   "region": "south",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8962092",
+   "field": "office",
+   "field_label": "משרדי",
+   "level": "student",
+   "employment": "student",
+   "years": null,
+   "hybrid": false,
+   "degree": null,
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": 9,
+   "tier": "hot",
+   "reasons": [
+    "משרת סטודנט",
+    "בדרום",
+    "תחום שבחרת",
+    "🤖 לא מתאים (20): המשרה היא בתפעול ו-Back Office, תחום שאינו ממוקד בפיתוח טכנולוגי או במדעי המחשב."
+   ],
+   "cv": "general",
+   "first_seen": "2026-12-29",
+   "owner_only": true,
+   "ai": {
+    "fit": 20,
+    "verdict": "skip",
+    "why": "המשרה היא בתפעול ו-Back Office, תחום שאינו ממוקד בפיתוח טכנולוגי או במדעי המחשב."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8959513",
@@ -877,11 +964,17 @@
    "tier": "hot",
    "reasons": [
     "משרת סטודנט",
-    "תחום שבחרת"
+    "תחום שבחרת",
+    "🤖 לא מתאים (0): משרת אבטחה וסיור שאינה קשורה לתחום הטכנולוגי או ללימודי מדעי המחשב."
    ],
    "cv": "general",
    "first_seen": "2026-12-29",
-   "owner_only": true
+   "owner_only": true,
+   "ai": {
+    "fit": 0,
+    "verdict": "skip",
+    "why": "משרת אבטחה וסיור שאינה קשורה לתחום הטכנולוגי או ללימודי מדעי המחשב."
+   }
   },
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8955371",
@@ -1817,6 +1910,38 @@
    "owner_only": false
   },
   {
+   "key": "comeet:Upwind:67.773",
+   "source": "comeet",
+   "origin": "board",
+   "company": "Upwind",
+   "title": "Infrastructure Engineer",
+   "location": "Ramat Gan, Tel Aviv",
+   "region": "center",
+   "url": "https://www.upwind.io/careers/senior-infrastructure-engineer-67-773",
+   "field": "devops",
+   "field_label": "DevOps / ענן",
+   "level": "possible",
+   "employment": "full",
+   "years": null,
+   "hybrid": false,
+   "degree": null,
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": 0,
+   "tier": "long",
+   "reasons": [
+    "בלי רמה מוגדרת"
+   ],
+   "cv": "tech",
+   "first_seen": "2026-12-29",
+   "owner_only": false
+  },
+  {
    "key": "email:https://www.linkedin.com/jobs/view/4506688222/",
    "source": "linkedin",
    "origin": "email",
@@ -2146,7 +2271,7 @@
    "title": "Security Engineer",
    "location": "Ramat Gan, Tel Aviv",
    "region": "center",
-   "url": "https://www.upwind.io/careers/security-engineer-37-77d?Share",
+   "url": "https://www.upwind.io/careers/security-engineer-37-77d",
    "field": "cyber",
    "field_label": "סייבר",
    "level": "possible",
@@ -2662,7 +2787,7 @@
    "title": "Security Analyst - Temporary position",
    "location": "Petah-Tikva, Israel, Petah Tikva (Remote)",
    "region": "center",
-   "url": "https://www.global-e.com/jobs/d7-773",
+   "url": "https://www.global-e.com/careers/d7-773/",
    "field": "cyber",
    "field_label": "סייבר",
    "level": "possible",
@@ -2729,7 +2854,7 @@
    "title": "DevOps Engineer",
    "location": "Tel Aviv, Tel-Aviv",
    "region": "center",
-   "url": "https://careers.deloitte.co.il/position/52-770-en/",
+   "url": "https://careers.deloitte.co.il/he/position/52-770-he/",
    "field": "devops",
    "field_label": "DevOps / ענן",
    "level": "possible",
