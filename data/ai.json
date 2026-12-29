@@ -34,13 +34,6 @@
   "model": "gemini-flash-latest",
   "v": 1
  },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942117": {
-  "fit": 0,
-  "verdict": "skip",
-  "why": "המשרה היא מזכירות רפואית ואינה קשורה לתחום מדעי המחשב, על פי כותרת המשרה בלבד.",
-  "model": "gemini-flash-latest",
-  "v": 1
- },
  "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8952892": {
   "fit": 0,
   "verdict": "skip",
@@ -172,6 +165,13 @@
   "verdict": "maybe",
   "why": "המשרה מתאימה כתמיכה טכנית לסטודנט למדעי המחשב, אך תיאור המשרה חסר.",
   "model": "gemini-flash-lite-latest",
+  "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8960852": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "משרת אבטחה פיזית שאינה בתחום הטכנולוגי ואינה מתאימה למטרות הקריירה של המועמד.",
+  "model": "gemini-flash-latest",
   "v": 2
  }
 }
