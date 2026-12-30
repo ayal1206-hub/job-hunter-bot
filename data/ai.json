@@ -173,5 +173,12 @@
   "why": "משרת אבטחה וסיור שאינה קשורה לתחום הטכנולוגי או ללימודי מדעי המחשב.",
   "model": "gemini-flash-latest",
   "v": 2
+ },
+ "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8962907": {
+  "fit": 0,
+  "verdict": "skip",
+  "why": "המשרה היא פקידות ובק אופיס כללי, שאינו מתאים למסלול הטכנולוגי המבוקש.",
+  "model": "gemini-flash-lite-latest",
+  "v": 2
  }
 }
