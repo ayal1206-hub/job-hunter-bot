@@ -1,11 +1,4 @@
 {
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942598": {
-  "fit": 10,
-  "verdict": "skip",
-  "why": "המשרה היא תמיכה טכנית בבזק שאינה משרת פיתוח תוכנה המתאימה לסטודנט למדעי המחשב.",
-  "model": "gemini-flash-lite-latest",
-  "v": 1
- },
  "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8954073": {
   "fit": 20,
   "verdict": "skip",
@@ -24,13 +17,6 @@
   "fit": 75,
   "verdict": "apply",
   "why": "משרת סטודנט בענן עם אופציה מרחוק המתאימה לפרופיל, אך חסר תיאור משרה מפורט.",
-  "model": "gemini-flash-latest",
-  "v": 1
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943813": {
-  "fit": 0,
-  "verdict": "skip",
-  "why": "המשרה היא בתחום האבטחה ואינה קשורה כלל למדעי המחשב או לפיתוח תוכנה.",
   "model": "gemini-flash-latest",
   "v": 1
  },
@@ -69,34 +55,6 @@
   "model": "gemini-flash-latest",
   "v": 1
  },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943785": {
-  "fit": 10,
-  "verdict": "skip",
-  "why": "משרת אבטחה שאינה קשורה כלל לתחום מדעי המחשב או לפיתוח תוכנה.",
-  "model": "gemini-flash-latest",
-  "v": 1
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943793": {
-  "fit": 0,
-  "verdict": "skip",
-  "why": "משרת אבטחה שאינה קשורה לתחום מדעי המחשב או לפיתוח תוכנה.",
-  "model": "gemini-flash-latest",
-  "v": 1
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943812": {
-  "fit": 0,
-  "verdict": "skip",
-  "why": "המשרה היא תפקיד מאבטח שאינו קשור לתחום הלימודים או לפיתוח תוכנה.",
-  "model": "gemini-flash-lite-latest",
-  "v": 2
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8135779": {
-  "fit": 0,
-  "verdict": "skip",
-  "why": "משרת אבטחה כללית שאינה בתחום הטכנולוגי ואינה רלוונטית כלל לפרופיל המועמד לפי כותרת המשרה.",
-  "model": "gemini-flash-latest",
-  "v": 2
- },
  "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8955371": {
   "fit": 0,
   "verdict": "skip",
@@ -115,13 +73,6 @@
   "fit": 75,
   "verdict": "maybe",
   "why": "המשרה מתאימה להוראת מבוא למדעי המחשב ופייתון, אך מיועדת לסטודנטית וחסר תיאור משרה מלא.",
-  "model": "gemini-flash-lite-latest",
-  "v": 2
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8942972": {
-  "fit": 40,
-  "verdict": "skip",
-  "why": "המשרה מיועדת להדרכה טכנולוגית ולא לפיתוח או תפקיד סטודנט טכני, ולכן אינה מתאימה לפרופיל שלו.",
   "model": "gemini-flash-lite-latest",
   "v": 2
  },
