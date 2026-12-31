@@ -41,20 +41,6 @@
   "model": "gemini-flash-latest",
   "v": 1
  },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8949451": {
-  "fit": 10,
-  "verdict": "skip",
-  "why": "לפי הכותרת, מדובר בהדרכה במרכז מבקרים ואינה קשורה לתחום מדעי המחשב או פיתוח תוכנה.",
-  "model": "gemini-flash-latest",
-  "v": 1
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943980": {
-  "fit": 10,
-  "verdict": "skip",
-  "why": "המשרה היא תפקיד אדמיניסטרטיבי ותפעולי שאינו קשור לתחום מדעי המחשב או פיתוח תוכנה.",
-  "model": "gemini-flash-latest",
-  "v": 1
- },
  "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8955371": {
   "fit": 0,
   "verdict": "skip",
@@ -66,13 +52,6 @@
   "fit": 15,
   "verdict": "skip",
   "why": "המשרה מתוארת כנציג בק אופיס כללי ולא תפקיד טכנולוגי מתאים לסטודנט למדעי המחשב.",
-  "model": "gemini-flash-lite-latest",
-  "v": 2
- },
- "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944009": {
-  "fit": 75,
-  "verdict": "maybe",
-  "why": "המשרה מתאימה להוראת מבוא למדעי המחשב ופייתון, אך מיועדת לסטודנטית וחסר תיאור משרה מלא.",
   "model": "gemini-flash-lite-latest",
   "v": 2
  },
