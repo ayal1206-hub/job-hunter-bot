@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:43:24+00:00",
+ "generated_at": "2027-01-01T03:19:11+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943857",
@@ -623,45 +623,6 @@
    }
   },
   {
-   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8960852",
-   "source": "alljob",
-   "origin": "email",
-   "company": "AllJobs",
-   "title": "מאבטחים/יות",
-   "location": "מספר אזורים",
-   "region": "any",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8960852",
-   "field": "security",
-   "field_label": "אבטחה",
-   "level": "student",
-   "employment": "student",
-   "years": null,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": false,
-   "score": 7,
-   "tier": "hot",
-   "reasons": [
-    "משרת סטודנט",
-    "תחום שבחרת",
-    "🤖 לא מתאים (0): משרת אבטחה פיזית שאינה בתחום הטכנולוגי ואינה מתאימה למטרות הקריירה של המועמד."
-   ],
-   "cv": "general",
-   "first_seen": "2026-12-29",
-   "owner_only": true,
-   "ai": {
-    "fit": 0,
-    "verdict": "skip",
-    "why": "משרת אבטחה פיזית שאינה בתחום הטכנולוגי ואינה מתאימה למטרות הקריירה של המועמד."
-   }
-  },
-  {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943807",
    "source": "alljob",
    "origin": "email",
@@ -698,6 +659,45 @@
     "fit": 0,
     "verdict": "skip",
     "why": "משרת אבטחה וסיור שאינה קשורה לתחום הטכנולוגי או ללימודי מדעי המחשב."
+   }
+  },
+  {
+   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8960852",
+   "source": "alljob",
+   "origin": "email",
+   "company": "AllJobs",
+   "title": "מאבטחים/יות",
+   "location": "מספר אזורים",
+   "region": "any",
+   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8960852",
+   "field": "security",
+   "field_label": "אבטחה",
+   "level": "student",
+   "employment": "student",
+   "years": null,
+   "hybrid": false,
+   "degree": null,
+   "min_gpa": null,
+   "years_left": null,
+   "final_year": false,
+   "min_study_year": null,
+   "remote": false,
+   "relocation": false,
+   "owner_hide": false,
+   "score": 7,
+   "tier": "hot",
+   "reasons": [
+    "משרת סטודנט",
+    "תחום שבחרת",
+    "🤖 לא מתאים (0): משרת אבטחה פיזית שאינה בתחום הטכנולוגי ואינה מתאימה למטרות הקריירה של המועמד."
+   ],
+   "cv": "general",
+   "first_seen": "2026-12-29",
+   "owner_only": true,
+   "ai": {
+    "fit": 0,
+    "verdict": "skip",
+    "why": "משרת אבטחה פיזית שאינה בתחום הטכנולוגי ואינה מתאימה למטרות הקריירה של המועמד."
    }
   },
   {
@@ -2914,7 +2914,7 @@
    "title": "Security Analyst - Temporary position",
    "location": "Petah-Tikva, Israel, Petah Tikva (Remote)",
    "region": "center",
-   "url": "https://www.global-e.com/ko/careers/d7-773/",
+   "url": "https://www.global-e.com/jobs/d7-773",
    "field": "cyber",
    "field_label": "סייבר",
    "level": "possible",
