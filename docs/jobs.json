@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:29:56+00:00",
+ "generated_at": "2027-01-02T02:57:23+00:00",
  "jobs": [
   {
    "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943857",
@@ -1048,41 +1048,6 @@
    ],
    "cv": "general",
    "first_seen": "2026-12-26",
-   "owner_only": true
-  },
-  {
-   "key": "email:https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8784887",
-   "source": "alljob",
-   "origin": "email",
-   "company": "צוות 3 היחידות",
-   "title": "לחברת הייטק גדולה בקריית גת דרושים /ות מאבטחים /ות ללא נשק!",
-   "location": "אשדוד, קרית גת, אשקלון ושדרות",
-   "region": "south",
-   "url": "https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8784887",
-   "field": "security",
-   "field_label": "אבטחה",
-   "level": "possible",
-   "employment": "part",
-   "years": null,
-   "hybrid": false,
-   "degree": null,
-   "min_gpa": null,
-   "years_left": null,
-   "final_year": false,
-   "min_study_year": null,
-   "remote": false,
-   "relocation": false,
-   "owner_hide": false,
-   "score": 5,
-   "tier": "good",
-   "reasons": [
-    "בלי רמה מוגדרת",
-    "משרה חלקית",
-    "בדרום",
-    "תחום שבחרת"
-   ],
-   "cv": "general",
-   "first_seen": "2026-12-18",
    "owner_only": true
   },
   {
@@ -3786,7 +3751,7 @@
    "title": "Data Analyst",
    "location": "Petah-Tikva, Israel, Petah Tikva",
    "region": "center",
-   "url": "https://www.global-e.com/careers/10-379/",
+   "url": "https://www.global-e.com/careers/10-379/?Share",
    "field": "data",
    "field_label": "דאטה / BI",
    "level": "possible",
